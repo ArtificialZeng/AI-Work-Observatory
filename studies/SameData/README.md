@@ -33,3 +33,11 @@ python3 commas.py
 ~~~
 
 Save the HTML file and open it in a browser. Use the language control to switch to Chinese.
+
+## Where do the two rankings disagree?
+
+About **77%** of squared rank differences between Microsoft and Anthropic remain within broad occupation groups.
+
+Rank the same 756 codes separately for Microsoft applicability and Anthropic exposure, averaging tied ranks. Subtract the mean rank difference in each of 22 two-digit SOC groups. The sum of squared residuals divided by the original sum of squared differences is 76.88% for the March 2026 release and 77.05% for December. Each occupation counts equally. These measures describe different constructs and the comparison does not validate one as a job-loss predictor.
+
+Run from this folder [`python3 within_groups.py`](within_groups.py).

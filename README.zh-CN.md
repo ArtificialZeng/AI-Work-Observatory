@@ -29,15 +29,19 @@
 * [跨平台排名](studies/SameData/README.zh-CN.md) · [CSV](studies/SameData/ai_applicability_scores.csv)
 * [调试产物分布在哪些标签下](studies/OneTask/README.zh-CN.md) · [CSV](studies/OneTask/debug_inputs.csv)
 
+* [每月达标的是同一批任务吗？](studies/Coverage/README.zh-CN.md)　48 个职业中有 15 个每月达标，其中 **14 个**凭相同的一组任务就能达标。
+
+* [两种排名的分歧发生在哪里？](studies/SameData/README.zh-CN.md)　微软与 Anthropic 排名差的平方和中，约 **77%** 来自职业大类内部差异。
+
 ## 离线复算
 
 下载[完整仓库](https://github.com/ArtificialZeng/AI-Work-Observatory/archive/refs/heads/main.zip)，解压后在浏览器中打开 HTML。在仓库根目录运行以下命令，需 Python 3.10 或以上版本。各专题列出来源、版本和校验值。
 
 ~~~sh
-(cd studies/SameData && python3 audit.py && python3 verify_coverage.py && python3 weights.py && python3 commas.py)
+(cd studies/SameData && python3 audit.py && python3 verify_coverage.py && python3 weights.py && python3 commas.py && python3 within_groups.py)
 (cd studies/OneTask && python3 focus.py && python3 verify_groups.py && python3 taskrank.py && python3 reissue.py && python3 fixed.py && python3 geography_windows.py)
 (cd studies/TaskLabels && python3 check.py)
-(cd studies/Coverage && python3 persist.py)
+(cd studies/Coverage && python3 persist.py && python3 same_tasks.py)
 ~~~
 
 独立分析使用截至 2026 年 12 月 21 日 UTC 采集的公开数据。署名与数据许可见各专题。结论由本项目负责。

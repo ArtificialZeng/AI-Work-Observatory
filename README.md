@@ -29,15 +29,19 @@ Four studies trace a published percentage back to its release, task, channel and
 * [Cross-platform comparison](studies/SameData/README.md) · [CSV](studies/SameData/ai_applicability_scores.csv)
 * [Which labels cover debugging?](studies/OneTask/README.md) · [CSV](studies/OneTask/debug_inputs.csv)
 
+* [Did the same tasks persist?](studies/Coverage/README.md)　Of 48 occupations, 15 met the coverage threshold every month. **14** did so with the same set of tasks.
+
+* [Where do the two rankings disagree?](studies/SameData/README.md)　About **77%** of squared rank differences between Microsoft and Anthropic remain within broad occupation groups.
+
 ## Reproduce offline
 
 Download the [complete repository](https://github.com/ArtificialZeng/AI-Work-Observatory/archive/refs/heads/main.zip) and open the HTML files locally. The following commands run from the repository root with Python 3.10 or later. Each study lists its source versions, optional retrieval steps and checksums.
 
 ~~~sh
-(cd studies/SameData && python3 audit.py && python3 verify_coverage.py && python3 weights.py && python3 commas.py)
+(cd studies/SameData && python3 audit.py && python3 verify_coverage.py && python3 weights.py && python3 commas.py && python3 within_groups.py)
 (cd studies/OneTask && python3 focus.py && python3 verify_groups.py && python3 taskrank.py && python3 reissue.py && python3 fixed.py && python3 geography_windows.py)
 (cd studies/TaskLabels && python3 check.py)
-(cd studies/Coverage && python3 persist.py)
+(cd studies/Coverage && python3 persist.py && python3 same_tasks.py)
 ~~~
 
 Independent analysis of public data, collected by 21 December 2026 UTC. Source credits and data terms appear in the individual studies. The original providers have not endorsed these interpretations.
