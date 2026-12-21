@@ -45,3 +45,11 @@ For optional full source verification, use **python3 -c "import reduce,sys; sys.
 ## Attribution
 
 [Anthropic Economic Index v1.0](https://huggingface.co/datasets/Anthropic/EconomicIndex/tree/f2c8dc763ffb71835f6d1a05b76cd4e67351c2a9/v1.0), CC BY. [O*NET® 30.2](https://www.onetcenter.org/dl_files/database/db_30_2_text.zip), US Department of Labor, Employment and Training Administration, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source tables selected, joined, compared, translated and visualized. No endorsement is implied.
+
+## Did the same tasks persist?
+
+Of 48 occupations, 15 met the coverage threshold every month. **14** did so with the same set of tasks.
+
+For the six months starting at the first cumulative crossing, we intersected positive task IDs across all six months. Financial managers needed five of 17 tasks. The monthly counts from March through August 2026 were 5, 6, 6, 6, 5 and 5. Only four appeared every month. Published precision affects visibility. The task labels cannot identify individual users or changes in employment.
+
+Run from this folder [`python3 same_tasks.py`](same_tasks.py).
