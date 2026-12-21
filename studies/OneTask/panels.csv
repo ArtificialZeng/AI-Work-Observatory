@@ -1,0 +1,67 @@
+channel,group,name,possible,present,hits,most_frequent_qualifying_task,its_hits,every_month
+claude_code,11,Management,7,7,0,,0,False
+claude_code,13,Business and Financial Operations,7,7,0,,0,False
+claude_code,15,Computer and Mathematical,7,7,0,,0,False
+claude_code,17,Architecture and Engineering,7,7,0,,0,False
+claude_code,19,"Life, Physical, and Social Science",7,7,0,,0,False
+claude_code,21,Community and Social Service,7,7,0,,0,False
+claude_code,23,Legal,7,7,0,,0,False
+claude_code,25,Educational Instruction and Library,7,7,0,,0,False
+claude_code,27,"Arts, Design, Entertainment, Sports, and Media",7,7,0,,0,False
+claude_code,29,Healthcare Practitioners and Technical,7,7,0,,0,False
+claude_code,31,Healthcare Support,7,7,6,19347,6,False
+claude_code,33,Protective Service,7,7,7,15261,7,True
+claude_code,35,Food Preparation and Serving Related,7,7,0,,0,False
+claude_code,37,Building and Grounds Cleaning and Maintenance,7,7,0,,0,False
+claude_code,39,Personal Care and Service,7,7,6,4466,6,False
+claude_code,41,Sales and Related,7,7,0,,0,False
+claude_code,43,Office and Administrative Support,7,7,0,,0,False
+claude_code,45,"Farming, Fishing, and Forestry",7,7,6,23359,6,False
+claude_code,47,Construction and Extraction,7,7,0,,0,False
+claude_code,49,"Installation, Maintenance, and Repair",7,7,4,17955,4,False
+claude_code,51,Production,7,7,7,10475,7,True
+claude_code,53,Transportation and Material Moving,7,7,0,,0,False
+1p_api,11,Management,7,7,0,,0,False
+1p_api,13,Business and Financial Operations,7,7,0,,0,False
+1p_api,15,Computer and Mathematical,7,7,0,,0,False
+1p_api,17,Architecture and Engineering,7,7,0,,0,False
+1p_api,19,"Life, Physical, and Social Science",7,7,0,,0,False
+1p_api,21,Community and Social Service,7,7,0,,0,False
+1p_api,23,Legal,7,7,0,,0,False
+1p_api,25,Educational Instruction and Library,7,7,0,,0,False
+1p_api,27,"Arts, Design, Entertainment, Sports, and Media",7,7,0,,0,False
+1p_api,29,Healthcare Practitioners and Technical,7,7,0,,0,False
+1p_api,31,Healthcare Support,7,7,5,19347,5,False
+1p_api,33,Protective Service,7,7,2,15261,2,False
+1p_api,35,Food Preparation and Serving Related,7,7,0,,0,False
+1p_api,37,Building and Grounds Cleaning and Maintenance,7,6,0,,0,False
+1p_api,39,Personal Care and Service,7,7,7,4466,7,True
+1p_api,41,Sales and Related,7,7,0,,0,False
+1p_api,43,Office and Administrative Support,7,7,0,,0,False
+1p_api,45,"Farming, Fishing, and Forestry",7,6,1,23359,1,False
+1p_api,47,Construction and Extraction,7,7,0,,0,False
+1p_api,49,"Installation, Maintenance, and Repair",7,7,1,11677,1,False
+1p_api,51,Production,7,7,0,,0,False
+1p_api,53,Transportation and Material Moving,7,7,0,,0,False
+claude_ai,11,Management,31,31,0,,0,False
+claude_ai,13,Business and Financial Operations,31,31,0,,0,False
+claude_ai,15,Computer and Mathematical,31,31,0,,0,False
+claude_ai,17,Architecture and Engineering,31,31,0,,0,False
+claude_ai,19,"Life, Physical, and Social Science",31,31,0,,0,False
+claude_ai,21,Community and Social Service,31,31,0,,0,False
+claude_ai,23,Legal,31,31,0,,0,False
+claude_ai,25,Educational Instruction and Library,31,31,0,,0,False
+claude_ai,27,"Arts, Design, Entertainment, Sports, and Media",31,31,0,,0,False
+claude_ai,29,Healthcare Practitioners and Technical,31,31,0,,0,False
+claude_ai,31,Healthcare Support,31,31,31,19347,31,True
+claude_ai,33,Protective Service,31,31,3,15261,3,False
+claude_ai,35,Food Preparation and Serving Related,31,31,0,,0,False
+claude_ai,37,Building and Grounds Cleaning and Maintenance,31,31,31,9530,31,True
+claude_ai,39,Personal Care and Service,31,31,17,4466,17,False
+claude_ai,41,Sales and Related,31,31,0,,0,False
+claude_ai,43,Office and Administrative Support,31,31,0,,0,False
+claude_ai,45,"Farming, Fishing, and Forestry",31,31,0,,0,False
+claude_ai,47,Construction and Extraction,31,31,0,,0,False
+claude_ai,49,"Installation, Maintenance, and Repair",31,31,0,,0,False
+claude_ai,51,Production,31,31,23,10475,23,False
+claude_ai,53,Transportation and Material Moving,31,31,0,,0,False

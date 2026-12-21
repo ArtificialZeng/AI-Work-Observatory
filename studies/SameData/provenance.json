@@ -1,0 +1,34 @@
+{
+  "2026_03_job_exposure.csv": {
+    "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/f2c8dc763ffb71835f6d1a05b76cd4e67351c2a9/labor_market_impacts/2026_03/job_exposure.csv",
+    "sha256": "4f0a3adf5feeb2ec5f5d02ab18cc5e851a2a4b8470bde84c0c9335017be12d68"
+  },
+  "2026_03_task_penetration.csv": {
+    "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/f2c8dc763ffb71835f6d1a05b76cd4e67351c2a9/labor_market_impacts/2026_03/task_penetration.csv",
+    "sha256": "85bee872db1d55d3e9a7f4e89da5ae4a5d59aa8ec875d728fbf4b7d820984616"
+  },
+  "2026_12_job_exposure.csv": {
+    "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/f2c8dc763ffb71835f6d1a05b76cd4e67351c2a9/labor_market_impacts/2026_12/job_exposure.csv",
+    "sha256": "f389916ccd58cafb20fe2dc4baf40c12f4f666899c0619788f59b4c0f2b9811b"
+  },
+  "2026_12_task_matches.csv": {
+    "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/f2c8dc763ffb71835f6d1a05b76cd4e67351c2a9/labor_market_impacts/2026_12/task_matches.csv",
+    "sha256": "7e40e047f7f5539c87893b2c7a9fa7dd731c80339aa7f69d3091211663c6c2b7"
+  },
+  "2026_12_task_penetration.csv": {
+    "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/f2c8dc763ffb71835f6d1a05b76cd4e67351c2a9/labor_market_impacts/2026_12/task_penetration.csv",
+    "sha256": "9d935b4b40fd7e8792f2ff386edea60ab0f6c3e5adc343564d35e9c2231d1ee5"
+  },
+  "README.md": {
+    "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/f2c8dc763ffb71835f6d1a05b76cd4e67351c2a9/labor_market_impacts/README.md",
+    "sha256": "ce6049de679bb442e7b2845a8954cc00d663b583919df9bb81e643dd9e0869ba"
+  },
+  "original_job_exposure.csv": {
+    "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/01eb1d0ba708f2c26d78c3b42c57776ef1383ab7/labor_market_impacts/job_exposure.csv",
+    "sha256": "4f0a3adf5feeb2ec5f5d02ab18cc5e851a2a4b8470bde84c0c9335017be12d68"
+  },
+  "original_task_penetration.csv": {
+    "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/01eb1d0ba708f2c26d78c3b42c57776ef1383ab7/labor_market_impacts/task_penetration.csv",
+    "sha256": "85bee872db1d55d3e9a7f4e89da5ae4a5d59aa8ec875d728fbf4b7d820984616"
+  }
+}

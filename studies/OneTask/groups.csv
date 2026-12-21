@@ -1,0 +1,989 @@
+channel,month,group,name,share,unique_task,task_bp,occupation,occupation_bp,consistent,at_least_half,group_at_least_1pct
+1p_api,2026-04,11,Management,617,8825,80,11-1011.00,89,True,False,True
+1p_api,2026-04,13,Business and Financial Operations,430,15732,33,13-1199.06,61,True,False,True
+1p_api,2026-04,15,Computer and Mathematical,2727,16221,488,15-1299.03,524,True,False,True
+1p_api,2026-04,17,Architecture and Engineering,396,3644,91,17-3025.00,93,True,False,True
+1p_api,2026-04,19,"Life, Physical, and Social Science",432,1538,81,19-4031.00,83,True,False,True
+1p_api,2026-04,21,Community and Social Service,106,12980,16,21-2021.00,17,True,False,True
+1p_api,2026-04,23,Legal,28,20238,6,23-1022.00,6,True,False,False
+1p_api,2026-04,25,Educational Instruction and Library,586,1706,121,25-4031.00,219,True,False,True
+1p_api,2026-04,27,"Arts, Design, Entertainment, Sports, and Media",1283,22664,141,27-3043.00,210,True,False,True
+1p_api,2026-04,29,Healthcare Practitioners and Technical,101,22691,3,29-1212.00,4,True,False,True
+1p_api,2026-04,31,Healthcare Support,32,19347,17,31-1131.00,18,True,True,False
+1p_api,2026-04,33,Protective Service,164,15261,92,33-3012.00,93,True,True,True
+1p_api,2026-04,35,Food Preparation and Serving Related,31,18751,8,35-9031.00,14,True,False,False
+1p_api,2026-04,39,Personal Care and Service,172,4466,116,39-3093.00,116,True,True,True
+1p_api,2026-04,41,Sales and Related,334,8114,33,41-4012.00,39,True,False,True
+1p_api,2026-04,43,Office and Administrative Support,1128,834,157,43-9061.00,163,True,False,True
+1p_api,2026-04,47,Construction and Extraction,7,17763,2,47-2231.00,2,True,False,False
+1p_api,2026-04,49,"Installation, Maintenance, and Repair",106,11677,41,49-2022.00,43,True,False,True
+1p_api,2026-04,51,Production,99,10475,46,51-8021.00,46,True,False,False
+1p_api,2026-04,53,Transportation and Material Moving,68,12748,21,53-2021.00,21,True,False,False
+1p_api,2026-05,11,Management,628,8825,73,11-1011.00,82,True,False,True
+1p_api,2026-05,13,Business and Financial Operations,463,15732,43,13-1199.06,73,True,False,True
+1p_api,2026-05,15,Computer and Mathematical,2817,16221,572,15-1299.03,611,True,False,True
+1p_api,2026-05,17,Architecture and Engineering,397,3644,82,17-3025.00,85,True,False,True
+1p_api,2026-05,19,"Life, Physical, and Social Science",429,1538,74,19-4031.00,76,True,False,True
+1p_api,2026-05,21,Community and Social Service,103,9188,13,21-1013.00,25,True,False,True
+1p_api,2026-05,23,Legal,36,20238,8,23-1022.00,9,True,False,False
+1p_api,2026-05,25,Educational Instruction and Library,616,22420,133,25-4022.00,234,True,False,True
+1p_api,2026-05,27,"Arts, Design, Entertainment, Sports, and Media",1264,22664,132,27-3043.00,209,True,False,True
+1p_api,2026-05,29,Healthcare Practitioners and Technical,76,1943,8,29-2052.00,9,True,False,False
+1p_api,2026-05,31,Healthcare Support,41,19347,24,31-1131.00,25,True,True,False
+1p_api,2026-05,33,Protective Service,171,15261,95,33-3012.00,95,True,True,True
+1p_api,2026-05,35,Food Preparation and Serving Related,36,18751,9,35-9031.00,16,True,False,False
+1p_api,2026-05,37,Building and Grounds Cleaning and Maintenance,7,9530,2,37-1011.00,5,True,False,False
+1p_api,2026-05,39,Personal Care and Service,195,4466,134,39-3093.00,135,True,True,True
+1p_api,2026-05,41,Sales and Related,372,8114,38,41-4012.00,44,True,False,True
+1p_api,2026-05,43,Office and Administrative Support,1192,834,165,43-9061.00,172,True,False,True
+1p_api,2026-05,45,"Farming, Fishing, and Forestry",10,23359,7,45-1011.00,9,True,True,False
+1p_api,2026-05,47,Construction and Extraction,8,17763,2,47-2231.00,2,True,False,False
+1p_api,2026-05,49,"Installation, Maintenance, and Repair",110,11677,43,49-2022.00,45,True,False,True
+1p_api,2026-05,51,Production,105,10475,45,51-8021.00,45,True,False,True
+1p_api,2026-05,53,Transportation and Material Moving,80,12748,23,53-2021.00,23,True,False,False
+1p_api,2026-06,11,Management,677,8825,70,11-1011.00,80,True,False,True
+1p_api,2026-06,13,Business and Financial Operations,508,16174,51,13-1161.01,75,True,False,True
+1p_api,2026-06,15,Computer and Mathematical,2708,16221,544,15-1299.03,583,True,False,True
+1p_api,2026-06,17,Architecture and Engineering,406,3644,71,17-3025.00,74,True,False,True
+1p_api,2026-06,19,"Life, Physical, and Social Science",454,1538,75,19-4031.00,78,True,False,True
+1p_api,2026-06,21,Community and Social Service,122,9204,16,21-1015.00,17,True,False,True
+1p_api,2026-06,23,Legal,36,20238,9,23-1022.00,10,True,False,False
+1p_api,2026-06,25,Educational Instruction and Library,644,22420,144,25-4022.00,248,True,False,True
+1p_api,2026-06,27,"Arts, Design, Entertainment, Sports, and Media",1230,3968,114,27-3042.00,219,True,False,True
+1p_api,2026-06,29,Healthcare Practitioners and Technical,87,1943,9,29-2052.00,10,True,False,False
+1p_api,2026-06,31,Healthcare Support,48,19347,25,31-1131.00,26,True,True,False
+1p_api,2026-06,33,Protective Service,176,15261,77,33-3012.00,77,True,False,True
+1p_api,2026-06,35,Food Preparation and Serving Related,45,18751,13,35-9031.00,22,True,False,False
+1p_api,2026-06,37,Building and Grounds Cleaning and Maintenance,8,9530,2,37-1011.00,5,True,False,False
+1p_api,2026-06,39,Personal Care and Service,254,4466,176,39-3093.00,177,True,True,True
+1p_api,2026-06,41,Sales and Related,451,8114,51,41-4012.00,60,True,False,True
+1p_api,2026-06,43,Office and Administrative Support,1269,11362,163,43-5061.00,166,True,False,True
+1p_api,2026-06,45,"Farming, Fishing, and Forestry",7,23359,4,45-1011.00,6,True,False,False
+1p_api,2026-06,47,Construction and Extraction,8,17763,2,47-2231.00,2,True,False,False
+1p_api,2026-06,49,"Installation, Maintenance, and Repair",122,11677,55,49-2022.00,57,True,False,True
+1p_api,2026-06,51,Production,105,10475,40,51-8021.00,40,True,False,True
+1p_api,2026-06,53,Transportation and Material Moving,95,12748,31,53-2021.00,32,True,False,False
+1p_api,2026-07,11,Management,664,8825,70,11-1011.00,82,True,False,True
+1p_api,2026-07,13,Business and Financial Operations,476,16174,52,13-1161.01,67,True,False,True
+1p_api,2026-07,15,Computer and Mathematical,2476,16221,489,15-1299.03,526,True,False,True
+1p_api,2026-07,17,Architecture and Engineering,422,3644,75,17-3025.00,77,True,False,True
+1p_api,2026-07,19,"Life, Physical, and Social Science",448,1538,73,19-4031.00,76,True,False,True
+1p_api,2026-07,21,Community and Social Service,115,9188,16,21-1013.00,27,True,False,True
+1p_api,2026-07,23,Legal,43,20238,8,23-1022.00,9,True,False,False
+1p_api,2026-07,25,Educational Instruction and Library,646,22420,153,25-4022.00,257,True,False,True
+1p_api,2026-07,27,"Arts, Design, Entertainment, Sports, and Media",1335,22664,172,27-3043.00,241,True,False,True
+1p_api,2026-07,29,Healthcare Practitioners and Technical,87,1943,9,29-2052.00,10,True,False,False
+1p_api,2026-07,31,Healthcare Support,47,19347,24,31-1131.00,25,True,False,False
+1p_api,2026-07,33,Protective Service,190,15261,79,33-3012.00,80,True,False,True
+1p_api,2026-07,35,Food Preparation and Serving Related,47,18751,13,35-9031.00,22,True,False,False
+1p_api,2026-07,37,Building and Grounds Cleaning and Maintenance,8,9530,2,37-1011.00,5,True,False,False
+1p_api,2026-07,39,Personal Care and Service,257,4466,179,39-3093.00,180,True,True,True
+1p_api,2026-07,41,Sales and Related,426,8114,48,41-4012.00,56,True,False,True
+1p_api,2026-07,43,Office and Administrative Support,1231,11362,181,43-5061.00,184,True,False,True
+1p_api,2026-07,45,"Farming, Fishing, and Forestry",7,23359,4,45-1011.00,6,True,False,False
+1p_api,2026-07,47,Construction and Extraction,8,23438,1,47-2031.00,2,True,False,False
+1p_api,2026-07,49,"Installation, Maintenance, and Repair",131,11677,57,49-2022.00,59,True,False,True
+1p_api,2026-07,51,Production,108,10475,42,51-8021.00,42,True,False,True
+1p_api,2026-07,53,Transportation and Material Moving,95,12748,32,53-2021.00,33,True,False,False
+1p_api,2026-08,11,Management,697,8825,76,11-1011.00,87,True,False,True
+1p_api,2026-08,13,Business and Financial Operations,479,16174,62,13-1161.01,77,True,False,True
+1p_api,2026-08,15,Computer and Mathematical,2402,16221,515,15-1299.03,555,True,False,True
+1p_api,2026-08,17,Architecture and Engineering,407,18175,74,17-2112.03,87,True,False,True
+1p_api,2026-08,19,"Life, Physical, and Social Science",457,1538,67,19-4031.00,70,True,False,True
+1p_api,2026-08,21,Community and Social Service,128,9188,18,21-1013.00,32,True,False,True
+1p_api,2026-08,23,Legal,34,20238,6,23-1022.00,7,True,False,False
+1p_api,2026-08,25,Educational Instruction and Library,683,22420,134,25-4022.00,246,True,False,True
+1p_api,2026-08,27,"Arts, Design, Entertainment, Sports, and Media",1126,9331,98,27-3091.00,165,True,False,True
+1p_api,2026-08,29,Healthcare Practitioners and Technical,101,1943,10,29-2052.00,12,True,False,True
+1p_api,2026-08,31,Healthcare Support,54,19347,28,31-1131.00,29,True,True,False
+1p_api,2026-08,33,Protective Service,213,15261,91,33-3012.00,91,True,False,True
+1p_api,2026-08,35,Food Preparation and Serving Related,54,18751,15,35-9031.00,26,True,False,False
+1p_api,2026-08,37,Building and Grounds Cleaning and Maintenance,11,9530,3,37-1011.00,7,True,False,False
+1p_api,2026-08,39,Personal Care and Service,297,4466,215,39-3093.00,217,True,True,True
+1p_api,2026-08,41,Sales and Related,483,680,52,41-2021.00,58,True,False,True
+1p_api,2026-08,43,Office and Administrative Support,1291,11362,186,43-5061.00,190,True,False,True
+1p_api,2026-08,45,"Farming, Fishing, and Forestry",7,23359,4,45-1011.00,6,True,False,False
+1p_api,2026-08,47,Construction and Extraction,10,23438,2,47-2031.00,2,True,False,False
+1p_api,2026-08,49,"Installation, Maintenance, and Repair",132,11677,58,49-2022.00,61,True,False,True
+1p_api,2026-08,51,Production,115,10475,33,51-8021.00,33,True,False,True
+1p_api,2026-08,53,Transportation and Material Moving,115,12748,41,53-2021.00,42,True,False,True
+1p_api,2026-09,11,Management,718,8825,76,11-1011.00,88,True,False,True
+1p_api,2026-09,13,Business and Financial Operations,511,16174,74,13-1161.01,85,True,False,True
+1p_api,2026-09,15,Computer and Mathematical,2319,16221,536,15-1299.03,575,True,False,True
+1p_api,2026-09,17,Architecture and Engineering,407,3644,76,17-3025.00,78,True,False,True
+1p_api,2026-09,19,"Life, Physical, and Social Science",483,12956,77,19-4061.00,96,True,False,True
+1p_api,2026-09,21,Community and Social Service,154,9188,24,21-1013.00,39,True,False,True
+1p_api,2026-09,23,Legal,34,20238,8,23-1022.00,9,True,False,False
+1p_api,2026-09,25,Educational Instruction and Library,654,1706,148,25-4031.00,269,True,False,True
+1p_api,2026-09,27,"Arts, Design, Entertainment, Sports, and Media",1002,9331,100,27-3091.00,175,True,False,True
+1p_api,2026-09,29,Healthcare Practitioners and Technical,119,1943,13,29-2052.00,14,True,False,True
+1p_api,2026-09,31,Healthcare Support,66,19347,33,31-1131.00,34,True,False,False
+1p_api,2026-09,33,Protective Service,217,15261,88,33-3012.00,88,True,False,True
+1p_api,2026-09,35,Food Preparation and Serving Related,57,18751,16,35-9031.00,28,True,False,False
+1p_api,2026-09,37,Building and Grounds Cleaning and Maintenance,11,9513,3,37-1011.00,7,True,False,False
+1p_api,2026-09,39,Personal Care and Service,338,4466,237,39-3093.00,239,True,True,True
+1p_api,2026-09,41,Sales and Related,521,8114,54,41-4012.00,64,True,False,True
+1p_api,2026-09,43,Office and Administrative Support,1394,11362,206,43-5061.00,210,True,False,True
+1p_api,2026-09,45,"Farming, Fishing, and Forestry",7,23359,4,45-1011.00,6,True,False,False
+1p_api,2026-09,47,Construction and Extraction,10,23438,2,47-2031.00,2,True,False,False
+1p_api,2026-09,49,"Installation, Maintenance, and Repair",142,11677,73,49-2022.00,76,True,True,True
+1p_api,2026-09,51,Production,112,10475,26,51-8021.00,26,True,False,True
+1p_api,2026-09,53,Transportation and Material Moving,129,12748,52,53-2021.00,53,True,False,True
+1p_api,2026-10,11,Management,680,8825,65,11-1011.00,75,True,False,True
+1p_api,2026-10,13,Business and Financial Operations,508,16174,79,13-1161.01,91,True,False,True
+1p_api,2026-10,15,Computer and Mathematical,2278,16221,592,15-1299.03,630,True,False,True
+1p_api,2026-10,17,Architecture and Engineering,374,3644,71,17-3025.00,74,True,False,True
+1p_api,2026-10,19,"Life, Physical, and Social Science",451,12956,72,19-4061.00,91,True,False,True
+1p_api,2026-10,21,Community and Social Service,117,9188,20,21-1013.00,32,True,False,True
+1p_api,2026-10,23,Legal,40,20238,8,23-1022.00,9,True,False,False
+1p_api,2026-10,25,Educational Instruction and Library,715,22420,146,25-4022.00,269,True,False,True
+1p_api,2026-10,27,"Arts, Design, Entertainment, Sports, and Media",1080,9331,125,27-3091.00,219,True,False,True
+1p_api,2026-10,29,Healthcare Practitioners and Technical,105,1943,9,29-2052.00,10,True,False,True
+1p_api,2026-10,31,Healthcare Support,68,19347,35,31-1131.00,36,True,True,False
+1p_api,2026-10,33,Protective Service,185,15261,67,33-3012.00,67,True,False,True
+1p_api,2026-10,35,Food Preparation and Serving Related,59,18751,14,35-9031.00,26,True,False,False
+1p_api,2026-10,37,Building and Grounds Cleaning and Maintenance,13,9513,4,37-1011.00,8,True,False,False
+1p_api,2026-10,39,Personal Care and Service,348,4466,229,39-3093.00,230,True,True,True
+1p_api,2026-10,41,Sales and Related,560,8114,55,41-4012.00,67,True,False,True
+1p_api,2026-10,43,Office and Administrative Support,1526,834,216,43-9061.00,231,True,False,True
+1p_api,2026-10,45,"Farming, Fishing, and Forestry",7,23359,3,45-1011.00,5,True,False,False
+1p_api,2026-10,47,Construction and Extraction,12,23438,2,47-2031.00,2,True,False,False
+1p_api,2026-10,49,"Installation, Maintenance, and Repair",137,11677,57,49-2022.00,59,True,False,True
+1p_api,2026-10,51,Production,109,10475,24,51-8021.00,24,True,False,True
+1p_api,2026-10,53,Transportation and Material Moving,121,12748,47,53-2021.00,47,True,False,True
+claude_ai,2024-04,11,Management,399,21222,51,11-2011.00,72,True,False,True
+claude_ai,2024-04,13,Business and Financial Operations,382,18933,67,13-2071.00,72,True,False,True
+claude_ai,2024-04,15,Computer and Mathematical,2360,1282,360,15-1232.00,383,True,False,True
+claude_ai,2024-04,17,Architecture and Engineering,357,7404,119,17-2061.00,123,True,False,True
+claude_ai,2024-04,19,"Life, Physical, and Social Science",631,20532,68,19-4012.00,69,True,False,True
+claude_ai,2024-04,21,Community and Social Service,114,12980,24,21-2021.00,26,True,False,True
+claude_ai,2024-04,23,Legal,89,3774,34,23-1011.00,57,True,False,False
+claude_ai,2024-04,25,Educational Instruction and Library,1313,22411,232,25-4022.00,294,True,False,True
+claude_ai,2024-04,27,"Arts, Design, Entertainment, Sports, and Media",2527,21000,260,27-3041.00,603,True,False,True
+claude_ai,2024-04,29,Healthcare Practitioners and Technical,201,1943,42,29-2052.00,42,True,False,True
+claude_ai,2024-04,31,Healthcare Support,102,19347,72,31-1131.00,84,True,True,True
+claude_ai,2024-04,33,Protective Service,22,9453,9,33-3051.04,9,True,False,False
+claude_ai,2024-04,35,Food Preparation and Serving Related,53,18751,25,35-9031.00,35,True,False,False
+claude_ai,2024-04,37,Building and Grounds Cleaning and Maintenance,10,9530,9,37-1011.00,9,True,True,False
+claude_ai,2024-04,39,Personal Care and Service,121,4466,75,39-3093.00,75,True,True,True
+claude_ai,2024-04,41,Sales and Related,569,2408,190,41-2011.00,201,True,False,True
+claude_ai,2024-04,43,Office and Administrative Support,583,23334,82,43-9041.00,82,True,False,True
+claude_ai,2024-04,45,"Farming, Fishing, and Forestry",2,23384,1,45-2092.00,1,True,False,False
+claude_ai,2024-04,47,Construction and Extraction,3,9867,0,47-2073.00,0,True,False,False
+claude_ai,2024-04,49,"Installation, Maintenance, and Repair",30,11655,12,49-2022.00,13,True,False,False
+claude_ai,2024-04,51,Production,71,10475,40,51-8021.00,40,True,True,False
+claude_ai,2024-04,53,Transportation and Material Moving,21,14575,6,53-6051.07,6,True,False,False
+claude_ai,2024-05,11,Management,399,21222,51,11-2011.00,71,True,False,True
+claude_ai,2024-05,13,Business and Financial Operations,369,18933,62,13-2071.00,67,True,False,True
+claude_ai,2024-05,15,Computer and Mathematical,2057,1282,316,15-1232.00,337,True,False,True
+claude_ai,2024-05,17,Architecture and Engineering,325,7404,98,17-2061.00,101,True,False,True
+claude_ai,2024-05,19,"Life, Physical, and Social Science",638,20532,65,19-4012.00,66,True,False,True
+claude_ai,2024-05,21,Community and Social Service,127,12980,26,21-2021.00,29,True,False,True
+claude_ai,2024-05,23,Legal,99,3774,39,23-1011.00,62,True,False,False
+claude_ai,2024-05,25,Educational Instruction and Library,1396,22411,242,25-4022.00,303,True,False,True
+claude_ai,2024-05,27,"Arts, Design, Entertainment, Sports, and Media",2697,21000,300,27-3041.00,663,True,False,True
+claude_ai,2024-05,29,Healthcare Practitioners and Technical,218,1943,45,29-2052.00,45,True,False,True
+claude_ai,2024-05,31,Healthcare Support,116,19347,82,31-1131.00,95,True,True,True
+claude_ai,2024-05,33,Protective Service,25,9453,11,33-3051.04,11,True,False,False
+claude_ai,2024-05,35,Food Preparation and Serving Related,58,18751,26,35-9031.00,37,True,False,False
+claude_ai,2024-05,37,Building and Grounds Cleaning and Maintenance,10,9530,9,37-1011.00,10,True,True,False
+claude_ai,2024-05,39,Personal Care and Service,128,4466,78,39-3093.00,78,True,True,True
+claude_ai,2024-05,41,Sales and Related,557,2408,190,41-2011.00,200,True,False,True
+claude_ai,2024-05,43,Office and Administrative Support,605,23334,84,43-9041.00,85,True,False,True
+claude_ai,2024-05,45,"Farming, Fishing, and Forestry",3,23384,2,45-2092.00,2,True,False,False
+claude_ai,2024-05,47,Construction and Extraction,3,23438,1,47-2031.00,1,True,False,False
+claude_ai,2024-05,49,"Installation, Maintenance, and Repair",31,11655,13,49-2022.00,14,True,False,False
+claude_ai,2024-05,51,Production,64,10475,32,51-8021.00,32,True,False,False
+claude_ai,2024-05,53,Transportation and Material Moving,23,14575,6,53-6051.07,6,True,False,False
+claude_ai,2024-06,11,Management,404,21222,55,11-2011.00,77,True,False,True
+claude_ai,2024-06,13,Business and Financial Operations,367,18933,64,13-2071.00,70,True,False,True
+claude_ai,2024-06,15,Computer and Mathematical,2224,1282,316,15-1232.00,336,True,False,True
+claude_ai,2024-06,17,Architecture and Engineering,331,7404,108,17-2061.00,111,True,False,True
+claude_ai,2024-06,19,"Life, Physical, and Social Science",593,20532,62,19-4012.00,63,True,False,True
+claude_ai,2024-06,21,Community and Social Service,137,12980,30,21-2021.00,33,True,False,True
+claude_ai,2024-06,23,Legal,91,3774,35,23-1011.00,58,True,False,False
+claude_ai,2024-06,25,Educational Instruction and Library,1223,22411,212,25-4022.00,272,True,False,True
+claude_ai,2024-06,27,"Arts, Design, Entertainment, Sports, and Media",2695,21000,273,27-3041.00,654,True,False,True
+claude_ai,2024-06,29,Healthcare Practitioners and Technical,231,1943,50,29-2052.00,50,True,False,True
+claude_ai,2024-06,31,Healthcare Support,115,19347,83,31-1131.00,95,True,True,True
+claude_ai,2024-06,33,Protective Service,22,9453,10,33-3051.04,10,True,False,False
+claude_ai,2024-06,35,Food Preparation and Serving Related,62,18751,27,35-9031.00,40,True,False,False
+claude_ai,2024-06,37,Building and Grounds Cleaning and Maintenance,11,9530,9,37-1011.00,10,True,True,False
+claude_ai,2024-06,39,Personal Care and Service,140,4466,84,39-3093.00,84,True,True,True
+claude_ai,2024-06,41,Sales and Related,584,2408,176,41-2011.00,187,True,False,True
+claude_ai,2024-06,43,Office and Administrative Support,579,23334,88,43-9041.00,88,True,False,True
+claude_ai,2024-06,45,"Farming, Fishing, and Forestry",3,23384,2,45-2092.00,2,True,False,False
+claude_ai,2024-06,47,Construction and Extraction,3,23438,1,47-2031.00,1,True,False,False
+claude_ai,2024-06,49,"Installation, Maintenance, and Repair",31,11655,13,49-2022.00,13,True,False,False
+claude_ai,2024-06,51,Production,71,10475,38,51-8021.00,38,True,True,False
+claude_ai,2024-06,53,Transportation and Material Moving,24,14575,6,53-6051.07,6,True,False,False
+claude_ai,2024-07,11,Management,375,21222,57,11-2011.00,79,True,False,True
+claude_ai,2024-07,13,Business and Financial Operations,331,18933,61,13-2071.00,66,True,False,True
+claude_ai,2024-07,15,Computer and Mathematical,3126,16120,481,15-1243.01,514,True,False,True
+claude_ai,2024-07,17,Architecture and Engineering,410,7404,165,17-2061.00,170,True,False,True
+claude_ai,2024-07,19,"Life, Physical, and Social Science",493,20532,55,19-4012.00,56,True,False,True
+claude_ai,2024-07,21,Community and Social Service,114,12980,27,21-2021.00,29,True,False,True
+claude_ai,2024-07,23,Legal,67,3774,24,23-1011.00,43,True,False,False
+claude_ai,2024-07,25,Educational Instruction and Library,892,22411,148,25-4022.00,199,True,False,True
+claude_ai,2024-07,27,"Arts, Design, Entertainment, Sports, and Media",2405,3968,190,27-3042.00,303,True,False,True
+claude_ai,2024-07,29,Healthcare Practitioners and Technical,202,22691,48,29-1212.00,49,True,False,True
+claude_ai,2024-07,31,Healthcare Support,92,19347,69,31-1131.00,78,True,True,False
+claude_ai,2024-07,33,Protective Service,16,9453,7,33-3051.04,7,True,False,False
+claude_ai,2024-07,35,Food Preparation and Serving Related,56,18751,22,35-9031.00,32,True,False,False
+claude_ai,2024-07,37,Building and Grounds Cleaning and Maintenance,10,9530,8,37-1011.00,9,True,True,False
+claude_ai,2024-07,39,Personal Care and Service,119,4466,70,39-3093.00,70,True,True,True
+claude_ai,2024-07,41,Sales and Related,585,2408,146,41-2011.00,156,True,False,True
+claude_ai,2024-07,43,Office and Administrative Support,476,23334,80,43-9041.00,80,True,False,True
+claude_ai,2024-07,45,"Farming, Fishing, and Forestry",2,23384,1,45-2092.00,1,True,False,False
+claude_ai,2024-07,47,Construction and Extraction,3,9867,0,47-2073.00,0,True,False,False
+claude_ai,2024-07,49,"Installation, Maintenance, and Repair",29,11655,10,49-2022.00,11,True,False,False
+claude_ai,2024-07,51,Production,100,10475,69,51-8021.00,69,True,True,True
+claude_ai,2024-07,53,Transportation and Material Moving,23,14575,6,53-6051.07,6,True,False,False
+claude_ai,2024-08,11,Management,367,21222,58,11-2011.00,80,True,False,True
+claude_ai,2024-08,13,Business and Financial Operations,317,18933,59,13-2071.00,64,True,False,True
+claude_ai,2024-08,15,Computer and Mathematical,3270,16120,513,15-1243.01,547,True,False,True
+claude_ai,2024-08,17,Architecture and Engineering,413,7404,168,17-2061.00,172,True,False,True
+claude_ai,2024-08,19,"Life, Physical, and Social Science",466,20532,52,19-4012.00,53,True,False,True
+claude_ai,2024-08,21,Community and Social Service,113,12980,28,21-2021.00,30,True,False,True
+claude_ai,2024-08,23,Legal,64,3774,21,23-1011.00,40,True,False,False
+claude_ai,2024-08,25,Educational Instruction and Library,832,22411,144,25-4022.00,195,True,False,True
+claude_ai,2024-08,27,"Arts, Design, Entertainment, Sports, and Media",2367,3968,193,27-3042.00,302,True,False,True
+claude_ai,2024-08,29,Healthcare Practitioners and Technical,201,22691,48,29-1212.00,50,True,False,True
+claude_ai,2024-08,31,Healthcare Support,91,19347,68,31-1131.00,77,True,True,False
+claude_ai,2024-08,33,Protective Service,16,9453,6,33-3051.04,6,True,False,False
+claude_ai,2024-08,35,Food Preparation and Serving Related,55,18751,22,35-9031.00,31,True,False,False
+claude_ai,2024-08,37,Building and Grounds Cleaning and Maintenance,9,9530,7,37-1011.00,8,True,True,False
+claude_ai,2024-08,39,Personal Care and Service,121,4466,72,39-3093.00,72,True,True,True
+claude_ai,2024-08,41,Sales and Related,583,2408,139,41-2011.00,150,True,False,True
+claude_ai,2024-08,43,Office and Administrative Support,475,23334,83,43-9041.00,84,True,False,True
+claude_ai,2024-08,45,"Farming, Fishing, and Forestry",2,23384,1,45-2092.00,1,True,False,False
+claude_ai,2024-08,47,Construction and Extraction,3,9867,0,47-2073.00,0,True,False,False
+claude_ai,2024-08,49,"Installation, Maintenance, and Repair",30,11655,10,49-2022.00,11,True,False,False
+claude_ai,2024-08,51,Production,103,10475,74,51-8021.00,74,True,True,True
+claude_ai,2024-08,53,Transportation and Material Moving,23,14575,6,53-6051.07,6,True,False,False
+claude_ai,2024-09,11,Management,363,21222,55,11-2011.00,75,True,False,True
+claude_ai,2024-09,13,Business and Financial Operations,322,18933,57,13-2071.00,62,True,False,True
+claude_ai,2024-09,15,Computer and Mathematical,3234,16120,505,15-1243.01,545,True,False,True
+claude_ai,2024-09,17,Architecture and Engineering,409,7404,159,17-2061.00,164,True,False,True
+claude_ai,2024-09,19,"Life, Physical, and Social Science",488,20532,52,19-4012.00,53,True,False,True
+claude_ai,2024-09,21,Community and Social Service,108,12980,25,21-2021.00,27,True,False,True
+claude_ai,2024-09,23,Legal,70,3774,23,23-1011.00,43,True,False,False
+claude_ai,2024-09,25,Educational Instruction and Library,909,22411,148,25-4022.00,199,True,False,True
+claude_ai,2024-09,27,"Arts, Design, Entertainment, Sports, and Media",2288,3968,197,27-3042.00,309,True,False,True
+claude_ai,2024-09,29,Healthcare Practitioners and Technical,196,22691,45,29-1212.00,46,True,False,True
+claude_ai,2024-09,31,Healthcare Support,93,19347,70,31-1131.00,79,True,True,False
+claude_ai,2024-09,33,Protective Service,18,9453,7,33-3051.04,7,True,False,False
+claude_ai,2024-09,35,Food Preparation and Serving Related,52,18751,22,35-9031.00,31,True,False,False
+claude_ai,2024-09,37,Building and Grounds Cleaning and Maintenance,8,9530,7,37-1011.00,8,True,True,False
+claude_ai,2024-09,39,Personal Care and Service,126,4466,73,39-3093.00,73,True,True,True
+claude_ai,2024-09,41,Sales and Related,561,2408,142,41-2011.00,152,True,False,True
+claude_ai,2024-09,43,Office and Administrative Support,507,23334,79,43-9041.00,80,True,False,True
+claude_ai,2024-09,45,"Farming, Fishing, and Forestry",2,23384,1,45-2092.00,1,True,False,False
+claude_ai,2024-09,47,Construction and Extraction,3,9867,0,47-2073.00,0,True,False,False
+claude_ai,2024-09,49,"Installation, Maintenance, and Repair",31,11655,11,49-2022.00,11,True,False,False
+claude_ai,2024-09,51,Production,98,10475,68,51-8021.00,68,True,True,False
+claude_ai,2024-09,53,Transportation and Material Moving,24,14575,6,53-6051.07,6,True,False,False
+claude_ai,2024-10,11,Management,364,21222,52,11-2011.00,72,True,False,True
+claude_ai,2024-10,13,Business and Financial Operations,335,18933,58,13-2071.00,64,True,False,True
+claude_ai,2024-10,15,Computer and Mathematical,3269,16120,500,15-1243.01,545,True,False,True
+claude_ai,2024-10,17,Architecture and Engineering,417,7404,153,17-2061.00,158,True,False,True
+claude_ai,2024-10,19,"Life, Physical, and Social Science",499,20532,48,19-4012.00,49,True,False,True
+claude_ai,2024-10,21,Community and Social Service,113,12980,25,21-2021.00,28,True,False,True
+claude_ai,2024-10,23,Legal,76,3774,25,23-1011.00,46,True,False,False
+claude_ai,2024-10,25,Educational Instruction and Library,957,22411,142,25-4022.00,191,True,False,True
+claude_ai,2024-10,27,"Arts, Design, Entertainment, Sports, and Media",2177,3968,186,27-3042.00,299,True,False,True
+claude_ai,2024-10,29,Healthcare Practitioners and Technical,193,22691,43,29-1212.00,45,True,False,True
+claude_ai,2024-10,31,Healthcare Support,93,19347,69,31-1131.00,78,True,True,False
+claude_ai,2024-10,33,Protective Service,18,9453,8,33-3051.04,8,True,False,False
+claude_ai,2024-10,35,Food Preparation and Serving Related,50,18751,20,35-9031.00,30,True,False,False
+claude_ai,2024-10,37,Building and Grounds Cleaning and Maintenance,8,9530,7,37-1011.00,8,True,True,False
+claude_ai,2024-10,39,Personal Care and Service,122,4466,70,39-3093.00,70,True,True,True
+claude_ai,2024-10,41,Sales and Related,549,2408,141,41-2011.00,150,True,False,True
+claude_ai,2024-10,43,Office and Administrative Support,508,23334,75,43-9041.00,76,True,False,True
+claude_ai,2024-10,45,"Farming, Fishing, and Forestry",2,23384,1,45-2092.00,1,True,False,False
+claude_ai,2024-10,47,Construction and Extraction,3,23438,1,47-2031.00,1,True,False,False
+claude_ai,2024-10,49,"Installation, Maintenance, and Repair",32,11655,11,49-2022.00,11,True,False,False
+claude_ai,2024-10,51,Production,98,10475,68,51-8021.00,68,True,True,False
+claude_ai,2024-10,53,Transportation and Material Moving,23,14575,6,53-6051.07,6,True,False,False
+claude_ai,2024-11,11,Management,373,21222,49,11-2011.00,70,True,False,True
+claude_ai,2024-11,13,Business and Financial Operations,346,18933,67,13-2071.00,73,True,False,True
+claude_ai,2024-11,15,Computer and Mathematical,3364,16120,489,15-1243.01,533,True,False,True
+claude_ai,2024-11,17,Architecture and Engineering,441,7404,157,17-2061.00,162,True,False,True
+claude_ai,2024-11,19,"Life, Physical, and Social Science",500,20532,44,19-4012.00,45,True,False,True
+claude_ai,2024-11,21,Community and Social Service,135,12980,33,21-2021.00,36,True,False,True
+claude_ai,2024-11,23,Legal,74,3774,24,23-1011.00,44,True,False,False
+claude_ai,2024-11,25,Educational Instruction and Library,876,22411,128,25-4022.00,175,True,False,True
+claude_ai,2024-11,27,"Arts, Design, Entertainment, Sports, and Media",2058,3968,176,27-3042.00,283,True,False,True
+claude_ai,2024-11,29,Healthcare Practitioners and Technical,200,22691,45,29-1212.00,47,True,False,True
+claude_ai,2024-11,31,Healthcare Support,87,19347,63,31-1131.00,71,True,True,False
+claude_ai,2024-11,33,Protective Service,18,9453,8,33-3051.04,8,True,False,False
+claude_ai,2024-11,35,Food Preparation and Serving Related,50,18751,19,35-9031.00,28,True,False,False
+claude_ai,2024-11,37,Building and Grounds Cleaning and Maintenance,9,9530,7,37-1011.00,8,True,True,False
+claude_ai,2024-11,39,Personal Care and Service,123,4466,72,39-3093.00,72,True,True,True
+claude_ai,2024-11,41,Sales and Related,592,2408,134,41-2011.00,143,True,False,True
+claude_ai,2024-11,43,Office and Administrative Support,488,23334,70,43-9041.00,71,True,False,True
+claude_ai,2024-11,45,"Farming, Fishing, and Forestry",2,23384,1,45-2092.00,1,True,False,False
+claude_ai,2024-11,47,Construction and Extraction,3,9867,0,47-2073.00,0,True,False,False
+claude_ai,2024-11,49,"Installation, Maintenance, and Repair",34,11655,10,49-2022.00,10,True,False,False
+claude_ai,2024-11,51,Production,104,10475,73,51-8021.00,73,True,True,True
+claude_ai,2024-11,53,Transportation and Material Moving,25,14575,6,53-6051.07,6,True,False,False
+claude_ai,2024-12,11,Management,362,21222,48,11-2011.00,68,True,False,True
+claude_ai,2024-12,13,Business and Financial Operations,340,18933,76,13-2071.00,82,True,False,True
+claude_ai,2024-12,15,Computer and Mathematical,3355,16120,484,15-1243.01,523,True,False,True
+claude_ai,2024-12,17,Architecture and Engineering,440,7404,160,17-2061.00,166,True,False,True
+claude_ai,2024-12,19,"Life, Physical, and Social Science",496,20532,44,19-4012.00,45,True,False,True
+claude_ai,2024-12,21,Community and Social Service,161,12980,42,21-2021.00,45,True,False,True
+claude_ai,2024-12,23,Legal,70,3774,22,23-1011.00,42,True,False,False
+claude_ai,2024-12,25,Educational Instruction and Library,798,22411,128,25-4022.00,177,True,False,True
+claude_ai,2024-12,27,"Arts, Design, Entertainment, Sports, and Media",2074,3968,172,27-3042.00,272,True,False,True
+claude_ai,2024-12,29,Healthcare Practitioners and Technical,220,22691,56,29-1212.00,58,True,False,True
+claude_ai,2024-12,31,Healthcare Support,93,19347,69,31-1131.00,77,True,True,False
+claude_ai,2024-12,33,Protective Service,18,9453,7,33-3051.04,7,True,False,False
+claude_ai,2024-12,35,Food Preparation and Serving Related,57,18751,19,35-9031.00,29,True,False,False
+claude_ai,2024-12,37,Building and Grounds Cleaning and Maintenance,8,9530,7,37-1011.00,7,True,True,False
+claude_ai,2024-12,39,Personal Care and Service,120,4466,71,39-3093.00,71,True,True,True
+claude_ai,2024-12,41,Sales and Related,647,2408,133,41-2011.00,143,True,False,True
+claude_ai,2024-12,43,Office and Administrative Support,467,23334,70,43-9041.00,71,True,False,True
+claude_ai,2024-12,45,"Farming, Fishing, and Forestry",2,23384,1,45-2092.00,1,True,False,False
+claude_ai,2024-12,47,Construction and Extraction,3,9867,0,47-2073.00,0,True,False,False
+claude_ai,2024-12,49,"Installation, Maintenance, and Repair",36,11655,10,49-2022.00,11,True,False,False
+claude_ai,2024-12,51,Production,111,10475,79,51-8021.00,79,True,True,True
+claude_ai,2024-12,53,Transportation and Material Moving,25,14575,6,53-6051.07,6,True,False,False
+claude_ai,2025-01,11,Management,381,21222,52,11-2011.00,75,True,False,True
+claude_ai,2025-01,13,Business and Financial Operations,346,18933,76,13-2071.00,82,True,False,True
+claude_ai,2025-01,15,Computer and Mathematical,3446,16120,515,15-1243.01,554,True,False,True
+claude_ai,2025-01,17,Architecture and Engineering,421,7404,150,17-2061.00,156,True,False,True
+claude_ai,2025-01,19,"Life, Physical, and Social Science",470,20532,42,19-4012.00,42,True,False,True
+claude_ai,2025-01,21,Community and Social Service,168,12980,44,21-2021.00,46,True,False,True
+claude_ai,2025-01,23,Legal,73,3774,20,23-1011.00,42,True,False,False
+claude_ai,2025-01,25,Educational Instruction and Library,752,22411,120,25-4022.00,170,True,False,True
+claude_ai,2025-01,27,"Arts, Design, Entertainment, Sports, and Media",2087,3968,177,27-3042.00,273,True,False,True
+claude_ai,2025-01,29,Healthcare Practitioners and Technical,238,22691,62,29-1212.00,64,True,False,True
+claude_ai,2025-01,31,Healthcare Support,90,19347,65,31-1131.00,74,True,True,False
+claude_ai,2025-01,33,Protective Service,18,9453,7,33-3051.04,7,True,False,False
+claude_ai,2025-01,35,Food Preparation and Serving Related,54,18751,19,35-9031.00,28,True,False,False
+claude_ai,2025-01,37,Building and Grounds Cleaning and Maintenance,9,9530,7,37-1011.00,8,True,True,False
+claude_ai,2025-01,39,Personal Care and Service,119,4466,69,39-3093.00,69,True,True,True
+claude_ai,2025-01,41,Sales and Related,650,2408,128,41-2011.00,138,True,False,True
+claude_ai,2025-01,43,Office and Administrative Support,482,23334,83,43-9041.00,84,True,False,True
+claude_ai,2025-01,45,"Farming, Fishing, and Forestry",2,23384,1,45-2092.00,1,True,False,False
+claude_ai,2025-01,47,Construction and Extraction,3,9867,0,47-2073.00,0,True,False,False
+claude_ai,2025-01,49,"Installation, Maintenance, and Repair",35,11655,9,49-2022.00,10,True,False,False
+claude_ai,2025-01,51,Production,108,10475,75,51-8021.00,75,True,True,True
+claude_ai,2025-01,53,Transportation and Material Moving,27,14575,6,53-6051.07,6,True,False,False
+claude_ai,2025-02,11,Management,373,21222,52,11-2011.00,74,True,False,True
+claude_ai,2025-02,13,Business and Financial Operations,330,18933,69,13-2071.00,75,True,False,True
+claude_ai,2025-02,15,Computer and Mathematical,3413,16120,483,15-1243.01,525,True,False,True
+claude_ai,2025-02,17,Architecture and Engineering,443,7404,156,17-2061.00,162,True,False,True
+claude_ai,2025-02,19,"Life, Physical, and Social Science",463,20532,40,19-4012.00,40,True,False,True
+claude_ai,2025-02,21,Community and Social Service,154,12980,40,21-2021.00,42,True,False,True
+claude_ai,2025-02,23,Legal,76,3774,21,23-1011.00,43,True,False,False
+claude_ai,2025-02,25,Educational Instruction and Library,737,22411,114,25-4022.00,161,True,False,True
+claude_ai,2025-02,27,"Arts, Design, Entertainment, Sports, and Media",2068,3968,180,27-3042.00,279,True,False,True
+claude_ai,2025-02,29,Healthcare Practitioners and Technical,226,22691,55,29-1212.00,57,True,False,True
+claude_ai,2025-02,31,Healthcare Support,138,19347,112,31-1131.00,121,True,True,True
+claude_ai,2025-02,33,Protective Service,17,9453,7,33-3051.04,7,True,False,False
+claude_ai,2025-02,35,Food Preparation and Serving Related,54,18751,20,35-9031.00,29,True,False,False
+claude_ai,2025-02,37,Building and Grounds Cleaning and Maintenance,8,9530,7,37-1011.00,8,True,True,False
+claude_ai,2025-02,39,Personal Care and Service,133,4466,82,39-3093.00,82,True,True,True
+claude_ai,2025-02,41,Sales and Related,604,2408,120,41-2011.00,129,True,False,True
+claude_ai,2025-02,43,Office and Administrative Support,482,23334,81,43-9041.00,82,True,False,True
+claude_ai,2025-02,45,"Farming, Fishing, and Forestry",2,23384,1,45-2092.00,1,True,False,False
+claude_ai,2025-02,47,Construction and Extraction,3,9867,0,47-2073.00,0,True,False,False
+claude_ai,2025-02,49,"Installation, Maintenance, and Repair",34,11655,9,49-2022.00,10,True,False,False
+claude_ai,2025-02,51,Production,111,10475,79,51-8021.00,79,True,True,True
+claude_ai,2025-02,53,Transportation and Material Moving,26,14575,6,53-6051.07,6,True,False,False
+claude_ai,2025-03,11,Management,356,21222,47,11-2011.00,67,True,False,True
+claude_ai,2025-03,13,Business and Financial Operations,322,18933,63,13-2071.00,68,True,False,True
+claude_ai,2025-03,15,Computer and Mathematical,3714,16120,522,15-1243.01,563,True,False,True
+claude_ai,2025-03,17,Architecture and Engineering,476,7404,174,17-2061.00,181,True,False,True
+claude_ai,2025-03,19,"Life, Physical, and Social Science",472,16960,51,19-4099.01,53,True,False,True
+claude_ai,2025-03,21,Community and Social Service,127,12980,33,21-2021.00,35,True,False,True
+claude_ai,2025-03,23,Legal,72,3774,20,23-1011.00,41,True,False,False
+claude_ai,2025-03,25,Educational Instruction and Library,734,22411,129,25-4022.00,175,True,False,True
+claude_ai,2025-03,27,"Arts, Design, Entertainment, Sports, and Media",1909,3968,166,27-3042.00,264,True,False,True
+claude_ai,2025-03,29,Healthcare Practitioners and Technical,203,22691,50,29-1212.00,52,True,False,True
+claude_ai,2025-03,31,Healthcare Support,100,19347,77,31-1131.00,85,True,True,True
+claude_ai,2025-03,33,Protective Service,17,9453,6,33-3051.04,6,True,False,False
+claude_ai,2025-03,35,Food Preparation and Serving Related,53,18751,19,35-9031.00,28,True,False,False
+claude_ai,2025-03,37,Building and Grounds Cleaning and Maintenance,8,9530,7,37-1011.00,7,True,True,False
+claude_ai,2025-03,39,Personal Care and Service,109,4466,63,39-3093.00,63,True,True,True
+claude_ai,2025-03,41,Sales and Related,613,2408,121,41-2011.00,130,True,False,True
+claude_ai,2025-03,43,Office and Administrative Support,463,23334,68,43-9041.00,68,True,False,True
+claude_ai,2025-03,45,"Farming, Fishing, and Forestry",2,23384,1,45-2092.00,1,True,False,False
+claude_ai,2025-03,47,Construction and Extraction,3,9867,0,47-2073.00,0,True,False,False
+claude_ai,2025-03,49,"Installation, Maintenance, and Repair",35,11655,9,49-2022.00,9,True,False,False
+claude_ai,2025-03,51,Production,118,10475,87,51-8021.00,87,True,True,True
+claude_ai,2025-03,53,Transportation and Material Moving,23,14575,5,53-6051.07,5,True,False,False
+claude_ai,2025-04,11,Management,353,21222,46,11-2011.00,66,True,False,True
+claude_ai,2025-04,13,Business and Financial Operations,323,18933,63,13-2071.00,68,True,False,True
+claude_ai,2025-04,15,Computer and Mathematical,3647,16120,484,15-1243.01,527,True,False,True
+claude_ai,2025-04,17,Architecture and Engineering,470,7404,165,17-2061.00,172,True,False,True
+claude_ai,2025-04,19,"Life, Physical, and Social Science",473,16960,47,19-4099.01,49,True,False,True
+claude_ai,2025-04,21,Community and Social Service,125,12980,32,21-2021.00,35,True,False,True
+claude_ai,2025-04,23,Legal,82,3774,22,23-1011.00,44,True,False,False
+claude_ai,2025-04,25,Educational Instruction and Library,819,22411,166,25-4022.00,209,True,False,True
+claude_ai,2025-04,27,"Arts, Design, Entertainment, Sports, and Media",1915,3968,169,27-3042.00,273,True,False,True
+claude_ai,2025-04,29,Healthcare Practitioners and Technical,198,22691,48,29-1212.00,50,True,False,True
+claude_ai,2025-04,31,Healthcare Support,74,19347,53,31-1131.00,60,True,True,False
+claude_ai,2025-04,33,Protective Service,17,9453,6,33-3051.04,6,True,False,False
+claude_ai,2025-04,35,Food Preparation and Serving Related,51,18751,18,35-9031.00,27,True,False,False
+claude_ai,2025-04,37,Building and Grounds Cleaning and Maintenance,8,9530,6,37-1011.00,7,True,True,False
+claude_ai,2025-04,39,Personal Care and Service,108,4466,60,39-3093.00,60,True,True,True
+claude_ai,2025-04,41,Sales and Related,607,2408,121,41-2011.00,131,True,False,True
+claude_ai,2025-04,43,Office and Administrative Support,485,23334,69,43-9041.00,70,True,False,True
+claude_ai,2025-04,45,"Farming, Fishing, and Forestry",2,23384,1,45-2092.00,1,True,False,False
+claude_ai,2025-04,47,Construction and Extraction,3,9867,0,47-2073.00,0,True,False,False
+claude_ai,2025-04,49,"Installation, Maintenance, and Repair",35,11655,9,49-2022.00,9,True,False,False
+claude_ai,2025-04,51,Production,114,10475,83,51-8021.00,83,True,True,True
+claude_ai,2025-04,53,Transportation and Material Moving,23,14575,5,53-6051.07,5,True,False,False
+claude_ai,2025-05,11,Management,361,21222,44,11-2011.00,63,True,False,True
+claude_ai,2025-05,13,Business and Financial Operations,334,18933,59,13-2071.00,64,True,False,True
+claude_ai,2025-05,15,Computer and Mathematical,3546,16120,456,15-1243.01,496,True,False,True
+claude_ai,2025-05,17,Architecture and Engineering,461,7404,155,17-2061.00,161,True,False,True
+claude_ai,2025-05,19,"Life, Physical, and Social Science",476,16960,50,19-4099.01,52,True,False,True
+claude_ai,2025-05,21,Community and Social Service,138,12980,36,21-2021.00,38,True,False,True
+claude_ai,2025-05,23,Legal,88,3774,22,23-1011.00,47,True,False,False
+claude_ai,2025-05,25,Educational Instruction and Library,912,22411,216,25-4022.00,255,True,False,True
+claude_ai,2025-05,27,"Arts, Design, Entertainment, Sports, and Media",1930,3968,169,27-3042.00,277,True,False,True
+claude_ai,2025-05,29,Healthcare Practitioners and Technical,199,22691,48,29-1212.00,50,True,False,True
+claude_ai,2025-05,31,Healthcare Support,68,19347,46,31-1131.00,53,True,True,False
+claude_ai,2025-05,33,Protective Service,16,9453,5,33-3051.04,5,True,False,False
+claude_ai,2025-05,35,Food Preparation and Serving Related,49,18751,16,35-9031.00,25,True,False,False
+claude_ai,2025-05,37,Building and Grounds Cleaning and Maintenance,9,9530,7,37-1011.00,8,True,True,False
+claude_ai,2025-05,39,Personal Care and Service,111,4466,59,39-3093.00,59,True,True,True
+claude_ai,2025-05,41,Sales and Related,602,680,114,41-2021.00,134,True,False,True
+claude_ai,2025-05,43,Office and Administrative Support,479,23334,63,43-9041.00,65,True,False,True
+claude_ai,2025-05,45,"Farming, Fishing, and Forestry",2,23384,1,45-2092.00,2,True,False,False
+claude_ai,2025-05,47,Construction and Extraction,3,9867,0,47-2073.00,0,True,False,False
+claude_ai,2025-05,49,"Installation, Maintenance, and Repair",36,11655,8,49-2022.00,9,True,False,False
+claude_ai,2025-05,51,Production,114,10475,81,51-8021.00,81,True,True,True
+claude_ai,2025-05,53,Transportation and Material Moving,24,14575,6,53-6051.07,6,True,False,False
+claude_ai,2025-06,11,Management,371,21222,41,11-2011.00,60,True,False,True
+claude_ai,2025-06,13,Business and Financial Operations,340,18933,61,13-2071.00,67,True,False,True
+claude_ai,2025-06,15,Computer and Mathematical,3596,16120,414,15-1243.01,449,True,False,True
+claude_ai,2025-06,17,Architecture and Engineering,471,7404,161,17-2061.00,168,True,False,True
+claude_ai,2025-06,19,"Life, Physical, and Social Science",459,16960,62,19-4099.01,65,True,False,True
+claude_ai,2025-06,21,Community and Social Service,158,12980,45,21-2021.00,47,True,False,True
+claude_ai,2025-06,23,Legal,78,3774,19,23-1011.00,44,True,False,False
+claude_ai,2025-06,25,Educational Instruction and Library,929,22411,285,25-4022.00,317,True,False,True
+claude_ai,2025-06,27,"Arts, Design, Entertainment, Sports, and Media",1836,3968,168,27-3042.00,261,True,False,True
+claude_ai,2025-06,29,Healthcare Practitioners and Technical,200,22691,50,29-1212.00,52,True,False,True
+claude_ai,2025-06,31,Healthcare Support,57,19347,34,31-1131.00,41,True,True,False
+claude_ai,2025-06,33,Protective Service,15,9453,4,33-3051.04,4,True,False,False
+claude_ai,2025-06,35,Food Preparation and Serving Related,40,18751,13,35-9031.00,20,True,False,False
+claude_ai,2025-06,37,Building and Grounds Cleaning and Maintenance,9,9530,7,37-1011.00,8,True,True,False
+claude_ai,2025-06,39,Personal Care and Service,107,4466,58,39-3093.00,58,True,True,True
+claude_ai,2025-06,41,Sales and Related,628,680,125,41-2021.00,147,True,False,True
+claude_ai,2025-06,43,Office and Administrative Support,447,23334,54,43-9041.00,55,True,False,True
+claude_ai,2025-06,45,"Farming, Fishing, and Forestry",2,23384,1,45-2092.00,1,True,False,False
+claude_ai,2025-06,47,Construction and Extraction,3,9867,0,47-2073.00,0,True,False,False
+claude_ai,2025-06,49,"Installation, Maintenance, and Repair",37,11748,8,49-2095.00,8,True,False,False
+claude_ai,2025-06,51,Production,122,10475,88,51-8021.00,88,True,True,True
+claude_ai,2025-06,53,Transportation and Material Moving,24,14575,6,53-6051.07,6,True,False,False
+claude_ai,2025-07,11,Management,385,21222,43,11-2011.00,64,True,False,True
+claude_ai,2025-07,13,Business and Financial Operations,355,18933,70,13-2071.00,76,True,False,True
+claude_ai,2025-07,15,Computer and Mathematical,3643,16120,414,15-1243.01,447,True,False,True
+claude_ai,2025-07,17,Architecture and Engineering,472,7404,166,17-2061.00,174,True,False,True
+claude_ai,2025-07,19,"Life, Physical, and Social Science",449,16960,67,19-4099.01,69,True,False,True
+claude_ai,2025-07,21,Community and Social Service,167,12980,48,21-2021.00,50,True,False,True
+claude_ai,2025-07,23,Legal,79,3774,18,23-1011.00,44,True,False,False
+claude_ai,2025-07,25,Educational Instruction and Library,875,22411,303,25-4022.00,337,True,False,True
+claude_ai,2025-07,27,"Arts, Design, Entertainment, Sports, and Media",1793,3968,164,27-3042.00,249,True,False,True
+claude_ai,2025-07,29,Healthcare Practitioners and Technical,207,22691,53,29-1212.00,55,True,False,True
+claude_ai,2025-07,31,Healthcare Support,54,19347,32,31-1131.00,38,True,True,False
+claude_ai,2025-07,33,Protective Service,15,9453,4,33-3051.04,4,True,False,False
+claude_ai,2025-07,35,Food Preparation and Serving Related,40,18751,12,35-9031.00,19,True,False,False
+claude_ai,2025-07,37,Building and Grounds Cleaning and Maintenance,10,9530,7,37-1011.00,8,True,True,False
+claude_ai,2025-07,39,Personal Care and Service,104,4466,56,39-3093.00,56,True,True,True
+claude_ai,2025-07,41,Sales and Related,662,680,137,41-2021.00,160,True,False,True
+claude_ai,2025-07,43,Office and Administrative Support,447,23334,55,43-9041.00,56,True,False,True
+claude_ai,2025-07,45,"Farming, Fishing, and Forestry",2,23384,1,45-2092.00,1,True,False,False
+claude_ai,2025-07,47,Construction and Extraction,3,23438,1,47-2031.00,1,True,False,False
+claude_ai,2025-07,49,"Installation, Maintenance, and Repair",38,11748,8,49-2095.00,9,True,False,False
+claude_ai,2025-07,51,Production,126,10475,90,51-8021.00,90,True,True,True
+claude_ai,2025-07,53,Transportation and Material Moving,25,14575,7,53-6051.07,7,True,False,False
+claude_ai,2025-08,11,Management,392,21222,43,11-2011.00,64,True,False,True
+claude_ai,2025-08,13,Business and Financial Operations,364,18933,75,13-2071.00,80,True,False,True
+claude_ai,2025-08,15,Computer and Mathematical,3535,16120,392,15-1243.01,424,True,False,True
+claude_ai,2025-08,17,Architecture and Engineering,466,7404,165,17-2061.00,173,True,False,True
+claude_ai,2025-08,19,"Life, Physical, and Social Science",450,16960,68,19-4099.01,71,True,False,True
+claude_ai,2025-08,21,Community and Social Service,187,12980,54,21-2021.00,56,True,False,True
+claude_ai,2025-08,23,Legal,77,3773,18,23-1011.00,43,True,False,False
+claude_ai,2025-08,25,Educational Instruction and Library,897,22411,301,25-4022.00,338,True,False,True
+claude_ai,2025-08,27,"Arts, Design, Entertainment, Sports, and Media",1820,3968,160,27-3042.00,243,True,False,True
+claude_ai,2025-08,29,Healthcare Practitioners and Technical,220,22691,58,29-1212.00,60,True,False,True
+claude_ai,2025-08,31,Healthcare Support,57,19347,34,31-1131.00,41,True,True,False
+claude_ai,2025-08,33,Protective Service,14,9453,4,33-3051.04,4,True,False,False
+claude_ai,2025-08,35,Food Preparation and Serving Related,43,18751,13,35-9031.00,20,True,False,False
+claude_ai,2025-08,37,Building and Grounds Cleaning and Maintenance,9,9530,7,37-1011.00,8,True,True,False
+claude_ai,2025-08,39,Personal Care and Service,104,4466,54,39-3093.00,54,True,True,True
+claude_ai,2025-08,41,Sales and Related,693,680,148,41-2021.00,175,True,False,True
+claude_ai,2025-08,43,Office and Administrative Support,444,23334,57,43-9041.00,58,True,False,True
+claude_ai,2025-08,45,"Farming, Fishing, and Forestry",2,23384,1,45-2092.00,1,True,False,False
+claude_ai,2025-08,47,Construction and Extraction,3,9867,0,47-2073.00,0,True,False,False
+claude_ai,2025-08,49,"Installation, Maintenance, and Repair",38,11748,9,49-2095.00,9,True,False,False
+claude_ai,2025-08,51,Production,127,10475,89,51-8021.00,89,True,True,True
+claude_ai,2025-08,53,Transportation and Material Moving,25,14575,7,53-6051.07,7,True,False,False
+claude_ai,2025-09,11,Management,394,21222,45,11-2011.00,67,True,False,True
+claude_ai,2025-09,13,Business and Financial Operations,362,18933,72,13-2071.00,77,True,False,True
+claude_ai,2025-09,15,Computer and Mathematical,3426,1282,378,15-1232.00,408,True,False,True
+claude_ai,2025-09,17,Architecture and Engineering,456,7404,160,17-2061.00,167,True,False,True
+claude_ai,2025-09,19,"Life, Physical, and Social Science",443,16960,59,19-4099.01,61,True,False,True
+claude_ai,2025-09,21,Community and Social Service,174,12980,48,21-2021.00,50,True,False,True
+claude_ai,2025-09,23,Legal,83,3774,19,23-1011.00,46,True,False,False
+claude_ai,2025-09,25,Educational Instruction and Library,985,22411,292,25-4022.00,327,True,False,True
+claude_ai,2025-09,27,"Arts, Design, Entertainment, Sports, and Media",1880,3968,167,27-3042.00,257,True,False,True
+claude_ai,2025-09,29,Healthcare Practitioners and Technical,207,22691,54,29-1212.00,56,True,False,True
+claude_ai,2025-09,31,Healthcare Support,56,19347,34,31-1131.00,40,True,True,False
+claude_ai,2025-09,33,Protective Service,15,9453,4,33-3051.04,4,True,False,False
+claude_ai,2025-09,35,Food Preparation and Serving Related,40,18751,13,35-9031.00,19,True,False,False
+claude_ai,2025-09,37,Building and Grounds Cleaning and Maintenance,9,9530,7,37-1011.00,8,True,True,False
+claude_ai,2025-09,39,Personal Care and Service,99,4466,50,39-3093.00,50,True,False,False
+claude_ai,2025-09,41,Sales and Related,673,680,136,41-2021.00,160,True,False,True
+claude_ai,2025-09,43,Office and Administrative Support,479,23334,62,43-9041.00,63,True,False,True
+claude_ai,2025-09,45,"Farming, Fishing, and Forestry",2,23384,1,45-2092.00,1,True,False,False
+claude_ai,2025-09,47,Construction and Extraction,3,23438,1,47-2031.00,1,True,False,False
+claude_ai,2025-09,49,"Installation, Maintenance, and Repair",37,11748,8,49-2095.00,8,True,False,False
+claude_ai,2025-09,51,Production,124,10475,86,51-8021.00,86,True,True,True
+claude_ai,2025-09,53,Transportation and Material Moving,26,14575,8,53-6051.07,8,True,False,False
+claude_ai,2025-10,11,Management,419,21222,44,11-2011.00,65,True,False,True
+claude_ai,2025-10,13,Business and Financial Operations,380,18933,80,13-2071.00,86,True,False,True
+claude_ai,2025-10,15,Computer and Mathematical,3334,1282,358,15-1232.00,388,True,False,True
+claude_ai,2025-10,17,Architecture and Engineering,457,7404,156,17-2061.00,165,True,False,True
+claude_ai,2025-10,19,"Life, Physical, and Social Science",480,16960,62,19-4099.01,64,True,False,True
+claude_ai,2025-10,21,Community and Social Service,201,12980,53,21-2021.00,55,True,False,True
+claude_ai,2025-10,23,Legal,85,3774,20,23-1011.00,49,True,False,False
+claude_ai,2025-10,25,Educational Instruction and Library,1003,22411,259,25-4022.00,299,True,False,True
+claude_ai,2025-10,27,"Arts, Design, Entertainment, Sports, and Media",1846,3968,158,27-3042.00,242,True,False,True
+claude_ai,2025-10,29,Healthcare Practitioners and Technical,207,22691,52,29-1212.00,54,True,False,True
+claude_ai,2025-10,31,Healthcare Support,54,19347,31,31-1131.00,38,True,True,False
+claude_ai,2025-10,33,Protective Service,15,9453,4,33-3051.04,4,True,False,False
+claude_ai,2025-10,35,Food Preparation and Serving Related,38,18751,11,35-9031.00,17,True,False,False
+claude_ai,2025-10,37,Building and Grounds Cleaning and Maintenance,10,9530,8,37-1011.00,9,True,True,False
+claude_ai,2025-10,39,Personal Care and Service,96,4466,46,39-3093.00,46,True,False,False
+claude_ai,2025-10,41,Sales and Related,680,680,137,41-2021.00,161,True,False,True
+claude_ai,2025-10,43,Office and Administrative Support,484,23334,58,43-9041.00,59,True,False,True
+claude_ai,2025-10,45,"Farming, Fishing, and Forestry",1,23384,1,45-2092.00,1,True,False,False
+claude_ai,2025-10,47,Construction and Extraction,3,23438,1,47-2031.00,1,True,False,False
+claude_ai,2025-10,49,"Installation, Maintenance, and Repair",40,11748,10,49-2095.00,10,True,False,False
+claude_ai,2025-10,51,Production,126,10475,85,51-8021.00,85,True,True,True
+claude_ai,2025-10,53,Transportation and Material Moving,27,14575,9,53-6051.07,9,True,False,False
+claude_ai,2025-11,11,Management,430,21222,44,11-2011.00,67,True,False,True
+claude_ai,2025-11,13,Business and Financial Operations,384,18933,78,13-2071.00,84,True,False,True
+claude_ai,2025-11,15,Computer and Mathematical,3225,1282,337,15-1232.00,366,True,False,True
+claude_ai,2025-11,17,Architecture and Engineering,454,7404,149,17-2061.00,158,True,False,True
+claude_ai,2025-11,19,"Life, Physical, and Social Science",484,16960,62,19-4099.01,64,True,False,True
+claude_ai,2025-11,21,Community and Social Service,219,12980,58,21-2021.00,60,True,False,True
+claude_ai,2025-11,23,Legal,85,3773,21,23-1011.00,50,True,False,False
+claude_ai,2025-11,25,Educational Instruction and Library,1015,22411,262,25-4022.00,301,True,False,True
+claude_ai,2025-11,27,"Arts, Design, Entertainment, Sports, and Media",1868,3968,153,27-3042.00,238,True,False,True
+claude_ai,2025-11,29,Healthcare Practitioners and Technical,210,22691,52,29-1212.00,53,True,False,True
+claude_ai,2025-11,31,Healthcare Support,53,19347,29,31-1131.00,35,True,True,False
+claude_ai,2025-11,33,Protective Service,14,9453,4,33-3051.04,4,True,False,False
+claude_ai,2025-11,35,Food Preparation and Serving Related,35,18751,10,35-9031.00,15,True,False,False
+claude_ai,2025-11,37,Building and Grounds Cleaning and Maintenance,11,9530,9,37-1011.00,10,True,True,False
+claude_ai,2025-11,39,Personal Care and Service,94,4466,44,39-3093.00,44,True,False,False
+claude_ai,2025-11,41,Sales and Related,701,680,143,41-2021.00,169,True,False,True
+claude_ai,2025-11,43,Office and Administrative Support,493,23334,57,43-9041.00,58,True,False,True
+claude_ai,2025-11,45,"Farming, Fishing, and Forestry",1,23384,1,45-2092.00,1,True,False,False
+claude_ai,2025-11,47,Construction and Extraction,4,23438,1,47-2031.00,1,True,False,False
+claude_ai,2025-11,49,"Installation, Maintenance, and Repair",39,11748,9,49-2095.00,9,True,False,False
+claude_ai,2025-11,51,Production,126,10475,82,51-8021.00,82,True,True,True
+claude_ai,2025-11,53,Transportation and Material Moving,27,14575,9,53-6051.07,9,True,False,False
+claude_ai,2025-12,11,Management,431,21222,43,11-2011.00,66,True,False,True
+claude_ai,2025-12,13,Business and Financial Operations,399,18933,87,13-2071.00,93,True,False,True
+claude_ai,2025-12,15,Computer and Mathematical,3128,1282,319,15-1232.00,346,True,False,True
+claude_ai,2025-12,17,Architecture and Engineering,446,7404,139,17-2061.00,148,True,False,True
+claude_ai,2025-12,19,"Life, Physical, and Social Science",487,16960,69,19-4099.01,71,True,False,True
+claude_ai,2025-12,21,Community and Social Service,246,12980,68,21-2021.00,70,True,False,True
+claude_ai,2025-12,23,Legal,82,3773,22,23-1011.00,50,True,False,False
+claude_ai,2025-12,25,Educational Instruction and Library,980,22411,290,25-4022.00,331,True,False,True
+claude_ai,2025-12,27,"Arts, Design, Entertainment, Sports, and Media",1889,3968,147,27-3042.00,226,True,False,True
+claude_ai,2025-12,29,Healthcare Practitioners and Technical,223,22691,57,29-1212.00,59,True,False,True
+claude_ai,2025-12,31,Healthcare Support,55,19347,29,31-1131.00,36,True,True,False
+claude_ai,2025-12,33,Protective Service,15,9453,4,33-3051.04,4,True,False,False
+claude_ai,2025-12,35,Food Preparation and Serving Related,39,18748,11,35-3031.00,11,True,False,False
+claude_ai,2025-12,37,Building and Grounds Cleaning and Maintenance,11,9530,8,37-1011.00,10,True,True,False
+claude_ai,2025-12,39,Personal Care and Service,96,4466,46,39-3093.00,46,True,False,False
+claude_ai,2025-12,41,Sales and Related,754,680,166,41-2021.00,197,True,False,True
+claude_ai,2025-12,43,Office and Administrative Support,493,23334,54,43-9041.00,56,True,False,True
+claude_ai,2025-12,45,"Farming, Fishing, and Forestry",1,23384,1,45-2092.00,1,True,False,False
+claude_ai,2025-12,47,Construction and Extraction,4,23438,1,47-2031.00,1,True,False,False
+claude_ai,2025-12,49,"Installation, Maintenance, and Repair",40,11748,10,49-2095.00,10,True,False,False
+claude_ai,2025-12,51,Production,129,10475,83,51-8021.00,83,True,True,True
+claude_ai,2025-12,53,Transportation and Material Moving,27,14575,9,53-6051.07,9,True,False,False
+claude_ai,2026-01,11,Management,479,21222,47,11-2011.00,71,True,False,True
+claude_ai,2026-01,13,Business and Financial Operations,438,18933,98,13-2071.00,105,True,False,True
+claude_ai,2026-01,15,Computer and Mathematical,3054,16221,341,15-1299.03,351,True,False,True
+claude_ai,2026-01,17,Architecture and Engineering,427,7404,131,17-2061.00,140,True,False,True
+claude_ai,2026-01,19,"Life, Physical, and Social Science",484,16960,78,19-4099.01,80,True,False,True
+claude_ai,2026-01,21,Community and Social Service,239,12980,65,21-2021.00,67,True,False,True
+claude_ai,2026-01,23,Legal,81,3773,21,23-1011.00,49,True,False,False
+claude_ai,2026-01,25,Educational Instruction and Library,995,22411,313,25-4022.00,360,True,False,True
+claude_ai,2026-01,27,"Arts, Design, Entertainment, Sports, and Media",1848,3968,146,27-3042.00,220,True,False,True
+claude_ai,2026-01,29,Healthcare Practitioners and Technical,233,22691,58,29-1212.00,60,True,False,True
+claude_ai,2026-01,31,Healthcare Support,55,19347,30,31-1131.00,36,True,True,False
+claude_ai,2026-01,33,Protective Service,16,9453,4,33-3051.04,4,True,False,False
+claude_ai,2026-01,35,Food Preparation and Serving Related,38,18748,11,35-3031.00,11,True,False,False
+claude_ai,2026-01,37,Building and Grounds Cleaning and Maintenance,12,9530,10,37-1011.00,11,True,True,False
+claude_ai,2026-01,39,Personal Care and Service,99,4466,46,39-3093.00,46,True,False,False
+claude_ai,2026-01,41,Sales and Related,762,680,170,41-2021.00,200,True,False,True
+claude_ai,2026-01,43,Office and Administrative Support,518,23334,61,43-9041.00,63,True,False,True
+claude_ai,2026-01,45,"Farming, Fishing, and Forestry",1,23384,1,45-2092.00,1,True,False,False
+claude_ai,2026-01,47,Construction and Extraction,4,23438,1,47-2031.00,1,True,False,False
+claude_ai,2026-01,49,"Installation, Maintenance, and Repair",41,11748,9,49-2095.00,9,True,False,False
+claude_ai,2026-01,51,Production,125,10475,76,51-8021.00,76,True,True,True
+claude_ai,2026-01,53,Transportation and Material Moving,29,14575,9,53-6051.07,10,True,False,False
+claude_ai,2026-02,11,Management,512,21222,48,11-2011.00,72,True,False,True
+claude_ai,2026-02,13,Business and Financial Operations,505,18933,112,13-2071.00,120,True,False,True
+claude_ai,2026-02,15,Computer and Mathematical,3059,16221,338,15-1299.03,350,True,False,True
+claude_ai,2026-02,17,Architecture and Engineering,426,7404,125,17-2061.00,134,True,False,True
+claude_ai,2026-02,19,"Life, Physical, and Social Science",504,16960,88,19-4099.01,91,True,False,True
+claude_ai,2026-02,21,Community and Social Service,224,12980,59,21-2021.00,61,True,False,True
+claude_ai,2026-02,23,Legal,89,3773,23,23-1011.00,54,True,False,False
+claude_ai,2026-02,25,Educational Instruction and Library,966,22411,273,25-4022.00,318,True,False,True
+claude_ai,2026-02,27,"Arts, Design, Entertainment, Sports, and Media",1671,3968,134,27-3042.00,200,True,False,True
+claude_ai,2026-02,29,Healthcare Practitioners and Technical,225,22691,53,29-1212.00,55,True,False,True
+claude_ai,2026-02,31,Healthcare Support,53,19347,29,31-1131.00,35,True,True,False
+claude_ai,2026-02,33,Protective Service,16,15261,4,33-3012.00,4,True,False,False
+claude_ai,2026-02,35,Food Preparation and Serving Related,38,18748,11,35-3031.00,11,True,False,False
+claude_ai,2026-02,37,Building and Grounds Cleaning and Maintenance,13,9530,10,37-1011.00,12,True,True,False
+claude_ai,2026-02,39,Personal Care and Service,108,4466,52,39-3093.00,53,True,False,True
+claude_ai,2026-02,41,Sales and Related,767,680,169,41-2021.00,195,True,False,True
+claude_ai,2026-02,43,Office and Administrative Support,595,23334,68,43-9041.00,72,True,False,True
+claude_ai,2026-02,45,"Farming, Fishing, and Forestry",1,23384,1,45-2092.00,1,True,False,False
+claude_ai,2026-02,47,Construction and Extraction,4,23438,1,47-2031.00,1,True,False,False
+claude_ai,2026-02,49,"Installation, Maintenance, and Repair",42,11748,9,49-2095.00,9,True,False,False
+claude_ai,2026-02,51,Production,124,10475,74,51-8021.00,74,True,True,True
+claude_ai,2026-02,53,Transportation and Material Moving,28,14575,10,53-6051.07,10,True,False,False
+claude_ai,2026-03,11,Management,559,21222,47,11-2011.00,71,True,False,True
+claude_ai,2026-03,13,Business and Financial Operations,587,18933,135,13-2071.00,160,True,False,True
+claude_ai,2026-03,15,Computer and Mathematical,2823,16221,377,15-1299.03,390,True,False,True
+claude_ai,2026-03,17,Architecture and Engineering,409,7404,112,17-2061.00,121,True,False,True
+claude_ai,2026-03,19,"Life, Physical, and Social Science",499,16960,80,19-4099.01,83,True,False,True
+claude_ai,2026-03,21,Community and Social Service,229,12980,59,21-2021.00,61,True,False,True
+claude_ai,2026-03,23,Legal,94,3773,24,23-1011.00,57,True,False,False
+claude_ai,2026-03,25,Educational Instruction and Library,1086,22411,320,25-4022.00,365,True,False,True
+claude_ai,2026-03,27,"Arts, Design, Entertainment, Sports, and Media",1420,3968,111,27-3042.00,168,True,False,True
+claude_ai,2026-03,29,Healthcare Practitioners and Technical,275,22691,66,29-1212.00,69,True,False,True
+claude_ai,2026-03,31,Healthcare Support,56,19347,30,31-1131.00,37,True,True,False
+claude_ai,2026-03,33,Protective Service,16,9453,4,33-3051.04,4,True,False,False
+claude_ai,2026-03,35,Food Preparation and Serving Related,43,18748,13,35-3031.00,13,True,False,False
+claude_ai,2026-03,37,Building and Grounds Cleaning and Maintenance,14,9530,11,37-1011.00,12,True,True,False
+claude_ai,2026-03,39,Personal Care and Service,113,4466,53,39-3093.00,53,True,False,True
+claude_ai,2026-03,41,Sales and Related,890,680,207,41-2021.00,242,True,False,True
+claude_ai,2026-03,43,Office and Administrative Support,647,23334,69,43-9041.00,74,True,False,True
+claude_ai,2026-03,45,"Farming, Fishing, and Forestry",2,23384,1,45-2092.00,2,True,False,False
+claude_ai,2026-03,47,Construction and Extraction,5,23438,1,47-2031.00,1,True,False,False
+claude_ai,2026-03,49,"Installation, Maintenance, and Repair",46,11748,9,49-2095.00,9,True,False,False
+claude_ai,2026-03,51,Production,121,10475,67,51-8021.00,67,True,True,True
+claude_ai,2026-03,53,Transportation and Material Moving,31,14575,9,53-6051.07,9,True,False,False
+claude_ai,2026-04,11,Management,607,21222,50,11-2011.00,76,True,False,True
+claude_ai,2026-04,13,Business and Financial Operations,598,18933,136,13-2071.00,155,True,False,True
+claude_ai,2026-04,15,Computer and Mathematical,2604,16221,480,15-1299.03,495,True,False,True
+claude_ai,2026-04,17,Architecture and Engineering,383,7404,92,17-2061.00,99,True,False,True
+claude_ai,2026-04,19,"Life, Physical, and Social Science",474,16960,67,19-4099.01,69,True,False,True
+claude_ai,2026-04,21,Community and Social Service,229,12980,61,21-2021.00,63,True,False,True
+claude_ai,2026-04,23,Legal,100,3773,26,23-1011.00,61,True,False,True
+claude_ai,2026-04,25,Educational Instruction and Library,1184,22411,350,25-4022.00,399,True,False,True
+claude_ai,2026-04,27,"Arts, Design, Entertainment, Sports, and Media",1362,23972,109,27-1024.00,120,True,False,True
+claude_ai,2026-04,29,Healthcare Practitioners and Technical,303,22691,72,29-1212.00,74,True,False,True
+claude_ai,2026-04,31,Healthcare Support,55,19347,29,31-1131.00,37,True,True,False
+claude_ai,2026-04,33,Protective Service,32,15261,18,33-3012.00,18,True,True,False
+claude_ai,2026-04,35,Food Preparation and Serving Related,43,18748,14,35-3031.00,14,True,False,False
+claude_ai,2026-04,37,Building and Grounds Cleaning and Maintenance,15,9530,11,37-1011.00,13,True,True,False
+claude_ai,2026-04,39,Personal Care and Service,113,4466,48,39-3093.00,49,True,False,True
+claude_ai,2026-04,41,Sales and Related,888,680,213,41-2021.00,253,True,False,True
+claude_ai,2026-04,43,Office and Administrative Support,759,23334,80,43-9041.00,88,True,False,True
+claude_ai,2026-04,45,"Farming, Fishing, and Forestry",4,23384,2,45-2092.00,2,True,False,False
+claude_ai,2026-04,47,Construction and Extraction,9,23438,2,47-2031.00,2,True,False,False
+claude_ai,2026-04,49,"Installation, Maintenance, and Repair",58,17955,16,49-9099.01,16,True,False,False
+claude_ai,2026-04,51,Production,110,10475,52,51-8021.00,52,True,False,True
+claude_ai,2026-04,53,Transportation and Material Moving,33,14575,10,53-6051.07,10,True,False,False
+claude_ai,2026-05,11,Management,607,21222,46,11-2011.00,71,True,False,True
+claude_ai,2026-05,13,Business and Financial Operations,598,18933,142,13-2071.00,155,True,False,True
+claude_ai,2026-05,15,Computer and Mathematical,2417,16221,502,15-1299.03,517,True,False,True
+claude_ai,2026-05,17,Architecture and Engineering,364,7404,78,17-2061.00,85,True,False,True
+claude_ai,2026-05,19,"Life, Physical, and Social Science",453,16960,54,19-4099.01,57,True,False,True
+claude_ai,2026-05,21,Community and Social Service,251,12980,71,21-2021.00,73,True,False,True
+claude_ai,2026-05,23,Legal,107,3773,27,23-1011.00,65,True,False,True
+claude_ai,2026-05,25,Educational Instruction and Library,1242,22411,372,25-4022.00,420,True,False,True
+claude_ai,2026-05,27,"Arts, Design, Entertainment, Sports, and Media",1360,3968,108,27-3042.00,170,True,False,True
+claude_ai,2026-05,29,Healthcare Practitioners and Technical,331,22691,79,29-1212.00,82,True,False,True
+claude_ai,2026-05,31,Healthcare Support,60,19347,31,31-1131.00,40,True,True,False
+claude_ai,2026-05,33,Protective Service,34,15261,19,33-3012.00,19,True,True,False
+claude_ai,2026-05,35,Food Preparation and Serving Related,47,18748,17,35-3031.00,17,True,False,False
+claude_ai,2026-05,37,Building and Grounds Cleaning and Maintenance,14,9530,9,37-1011.00,11,True,True,False
+claude_ai,2026-05,39,Personal Care and Service,118,4466,52,39-3093.00,52,True,False,True
+claude_ai,2026-05,41,Sales and Related,918,680,226,41-2021.00,273,True,False,True
+claude_ai,2026-05,43,Office and Administrative Support,808,23334,79,43-9041.00,87,True,False,True
+claude_ai,2026-05,45,"Farming, Fishing, and Forestry",4,23384,2,45-2092.00,2,True,False,False
+claude_ai,2026-05,47,Construction and Extraction,10,23438,3,47-2031.00,3,True,False,False
+claude_ai,2026-05,49,"Installation, Maintenance, and Repair",64,17955,22,49-9099.01,22,True,False,False
+claude_ai,2026-05,51,Production,108,10475,46,51-8021.00,46,True,False,True
+claude_ai,2026-05,53,Transportation and Material Moving,35,14575,10,53-6051.07,11,True,False,False
+claude_ai,2026-06,11,Management,610,18593,44,11-9033.00,47,True,False,True
+claude_ai,2026-06,13,Business and Financial Operations,619,18933,152,13-2071.00,166,True,False,True
+claude_ai,2026-06,15,Computer and Mathematical,2419,16221,582,15-1299.03,597,True,False,True
+claude_ai,2026-06,17,Architecture and Engineering,359,7404,72,17-2061.00,79,True,False,True
+claude_ai,2026-06,19,"Life, Physical, and Social Science",431,16960,55,19-4099.01,58,True,False,True
+claude_ai,2026-06,21,Community and Social Service,230,12980,65,21-2021.00,67,True,False,True
+claude_ai,2026-06,23,Legal,113,3773,28,23-1011.00,68,True,False,True
+claude_ai,2026-06,25,Educational Instruction and Library,1206,22411,405,25-4022.00,454,True,False,True
+claude_ai,2026-06,27,"Arts, Design, Entertainment, Sports, and Media",1261,23972,103,27-1024.00,114,True,False,True
+claude_ai,2026-06,29,Healthcare Practitioners and Technical,334,22691,83,29-1212.00,86,True,False,True
+claude_ai,2026-06,31,Healthcare Support,64,19347,34,31-1131.00,44,True,True,False
+claude_ai,2026-06,33,Protective Service,35,15261,19,33-3012.00,19,True,True,False
+claude_ai,2026-06,35,Food Preparation and Serving Related,53,18748,20,35-3031.00,20,True,False,False
+claude_ai,2026-06,37,Building and Grounds Cleaning and Maintenance,14,9530,9,37-1011.00,11,True,True,False
+claude_ai,2026-06,39,Personal Care and Service,130,4466,60,39-3093.00,61,True,False,True
+claude_ai,2026-06,41,Sales and Related,977,680,239,41-2021.00,287,True,False,True
+claude_ai,2026-06,43,Office and Administrative Support,874,23334,88,43-9041.00,97,True,False,True
+claude_ai,2026-06,45,"Farming, Fishing, and Forestry",4,23384,1,45-2092.00,1,True,False,False
+claude_ai,2026-06,47,Construction and Extraction,12,23438,3,47-2031.00,3,True,False,False
+claude_ai,2026-06,49,"Installation, Maintenance, and Repair",66,17955,21,49-9099.01,21,True,False,False
+claude_ai,2026-06,51,Production,106,10475,45,51-8021.00,45,True,False,True
+claude_ai,2026-06,53,Transportation and Material Moving,38,14575,11,53-6051.07,11,True,False,False
+claude_ai,2026-07,11,Management,614,18593,45,11-9033.00,48,True,False,True
+claude_ai,2026-07,13,Business and Financial Operations,628,18933,153,13-2071.00,166,True,False,True
+claude_ai,2026-07,15,Computer and Mathematical,2323,16221,561,15-1299.03,575,True,False,True
+claude_ai,2026-07,17,Architecture and Engineering,373,7404,73,17-2061.00,81,True,False,True
+claude_ai,2026-07,19,"Life, Physical, and Social Science",412,16960,57,19-4099.01,60,True,False,True
+claude_ai,2026-07,21,Community and Social Service,216,12980,61,21-2021.00,63,True,False,True
+claude_ai,2026-07,23,Legal,125,3773,29,23-1011.00,73,True,False,True
+claude_ai,2026-07,25,Educational Instruction and Library,1165,22411,448,25-4022.00,498,True,False,True
+claude_ai,2026-07,27,"Arts, Design, Entertainment, Sports, and Media",1216,23972,106,27-1024.00,115,True,False,True
+claude_ai,2026-07,29,Healthcare Practitioners and Technical,343,22691,89,29-1212.00,92,True,False,True
+claude_ai,2026-07,31,Healthcare Support,69,19347,38,31-1131.00,49,True,True,False
+claude_ai,2026-07,33,Protective Service,31,15261,15,33-3012.00,15,True,False,False
+claude_ai,2026-07,35,Food Preparation and Serving Related,61,18748,28,35-3031.00,28,True,False,False
+claude_ai,2026-07,37,Building and Grounds Cleaning and Maintenance,15,9530,10,37-1011.00,12,True,True,False
+claude_ai,2026-07,39,Personal Care and Service,135,4466,65,39-3093.00,65,True,False,True
+claude_ai,2026-07,41,Sales and Related,1032,680,258,41-2021.00,314,True,False,True
+claude_ai,2026-07,43,Office and Administrative Support,892,23334,88,43-9041.00,98,True,False,True
+claude_ai,2026-07,45,"Farming, Fishing, and Forestry",3,23384,1,45-2092.00,1,True,False,False
+claude_ai,2026-07,47,Construction and Extraction,12,23438,3,47-2031.00,3,True,False,False
+claude_ai,2026-07,49,"Installation, Maintenance, and Repair",67,17955,20,49-9099.01,20,True,False,False
+claude_ai,2026-07,51,Production,112,10475,45,51-8021.00,45,True,False,True
+claude_ai,2026-07,53,Transportation and Material Moving,41,14575,12,53-6051.07,13,True,False,False
+claude_ai,2026-08,11,Management,603,18593,46,11-9033.00,49,True,False,True
+claude_ai,2026-08,13,Business and Financial Operations,623,18933,157,13-2071.00,171,True,False,True
+claude_ai,2026-08,15,Computer and Mathematical,2271,16221,581,15-1299.03,596,True,False,True
+claude_ai,2026-08,17,Architecture and Engineering,376,7404,72,17-2061.00,79,True,False,True
+claude_ai,2026-08,19,"Life, Physical, and Social Science",399,16960,54,19-4099.01,57,True,False,True
+claude_ai,2026-08,21,Community and Social Service,212,12980,59,21-2021.00,61,True,False,True
+claude_ai,2026-08,23,Legal,128,3773,31,23-1011.00,76,True,False,True
+claude_ai,2026-08,25,Educational Instruction and Library,1230,22411,474,25-4022.00,526,True,False,True
+claude_ai,2026-08,27,"Arts, Design, Entertainment, Sports, and Media",1201,23972,99,27-1024.00,109,True,False,True
+claude_ai,2026-08,29,Healthcare Practitioners and Technical,358,22691,93,29-1212.00,96,True,False,True
+claude_ai,2026-08,31,Healthcare Support,72,19347,41,31-1131.00,52,True,True,False
+claude_ai,2026-08,33,Protective Service,31,15261,13,33-3012.00,13,True,False,False
+claude_ai,2026-08,35,Food Preparation and Serving Related,67,18748,31,35-3031.00,31,True,False,False
+claude_ai,2026-08,37,Building and Grounds Cleaning and Maintenance,14,9530,9,37-1011.00,11,True,True,False
+claude_ai,2026-08,39,Personal Care and Service,139,4466,66,39-3093.00,66,True,False,True
+claude_ai,2026-08,41,Sales and Related,1075,680,275,41-2021.00,336,True,False,True
+claude_ai,2026-08,43,Office and Administrative Support,908,23334,87,43-9041.00,97,True,False,True
+claude_ai,2026-08,45,"Farming, Fishing, and Forestry",3,23384,1,45-2092.00,1,True,False,False
+claude_ai,2026-08,47,Construction and Extraction,12,23438,3,47-2031.00,3,True,False,False
+claude_ai,2026-08,49,"Installation, Maintenance, and Repair",67,17955,18,49-9099.01,18,True,False,False
+claude_ai,2026-08,51,Production,112,10475,43,51-8021.00,44,True,False,True
+claude_ai,2026-08,53,Transportation and Material Moving,44,14575,14,53-6051.07,14,True,False,False
+claude_ai,2026-09,11,Management,570,18593,44,11-9033.00,47,True,False,True
+claude_ai,2026-09,13,Business and Financial Operations,580,18933,136,13-2071.00,149,True,False,True
+claude_ai,2026-09,15,Computer and Mathematical,2173,16221,510,15-1299.03,523,True,False,True
+claude_ai,2026-09,17,Architecture and Engineering,373,7404,67,17-2061.00,74,True,False,True
+claude_ai,2026-09,19,"Life, Physical, and Social Science",399,16960,48,19-4099.01,51,True,False,True
+claude_ai,2026-09,21,Community and Social Service,190,12980,53,21-2021.00,56,True,False,True
+claude_ai,2026-09,23,Legal,136,3774,31,23-1011.00,78,True,False,True
+claude_ai,2026-09,25,Educational Instruction and Library,1398,22411,460,25-4022.00,516,True,False,True
+claude_ai,2026-09,27,"Arts, Design, Entertainment, Sports, and Media",1269,3968,105,27-3042.00,162,True,False,True
+claude_ai,2026-09,29,Healthcare Practitioners and Technical,336,22691,85,29-1212.00,88,True,False,True
+claude_ai,2026-09,31,Healthcare Support,72,19347,41,31-1131.00,52,True,True,False
+claude_ai,2026-09,33,Protective Service,28,15261,10,33-3012.00,10,True,False,False
+claude_ai,2026-09,35,Food Preparation and Serving Related,58,18748,25,35-3031.00,25,True,False,False
+claude_ai,2026-09,37,Building and Grounds Cleaning and Maintenance,12,9530,7,37-1011.00,10,True,True,False
+claude_ai,2026-09,39,Personal Care and Service,127,4466,58,39-3093.00,58,True,False,True
+claude_ai,2026-09,41,Sales and Related,957,680,237,41-2021.00,290,True,False,True
+claude_ai,2026-09,43,Office and Administrative Support,947,23334,91,43-9041.00,101,True,False,True
+claude_ai,2026-09,45,"Farming, Fishing, and Forestry",3,23384,1,45-2092.00,1,True,False,False
+claude_ai,2026-09,47,Construction and Extraction,11,23438,3,47-2031.00,3,True,False,False
+claude_ai,2026-09,49,"Installation, Maintenance, and Repair",63,17955,15,49-9099.01,15,True,False,False
+claude_ai,2026-09,51,Production,108,10475,43,51-8021.00,43,True,False,True
+claude_ai,2026-09,53,Transportation and Material Moving,42,14575,14,53-6051.07,14,True,False,False
+claude_ai,2026-10,11,Management,558,18593,36,11-9033.00,39,True,False,True
+claude_ai,2026-10,13,Business and Financial Operations,570,18933,116,13-2071.00,128,True,False,True
+claude_ai,2026-10,15,Computer and Mathematical,2392,16221,559,15-1299.03,573,True,False,True
+claude_ai,2026-10,17,Architecture and Engineering,398,7404,66,17-2061.00,73,True,False,True
+claude_ai,2026-10,19,"Life, Physical, and Social Science",404,16960,45,19-4099.01,49,True,False,True
+claude_ai,2026-10,21,Community and Social Service,153,12980,43,21-2021.00,46,True,False,True
+claude_ai,2026-10,23,Legal,130,3773,31,23-1011.00,74,True,False,True
+claude_ai,2026-10,25,Educational Instruction and Library,1419,22411,393,25-4022.00,453,True,False,True
+claude_ai,2026-10,27,"Arts, Design, Entertainment, Sports, and Media",1253,3968,100,27-3042.00,150,True,False,True
+claude_ai,2026-10,29,Healthcare Practitioners and Technical,285,22691,70,29-1212.00,74,True,False,True
+claude_ai,2026-10,31,Healthcare Support,66,19347,38,31-1131.00,46,True,True,False
+claude_ai,2026-10,33,Protective Service,37,15261,19,33-3012.00,19,True,False,False
+claude_ai,2026-10,35,Food Preparation and Serving Related,56,18748,23,35-3031.00,23,True,False,False
+claude_ai,2026-10,37,Building and Grounds Cleaning and Maintenance,12,9530,7,37-1011.00,10,True,True,False
+claude_ai,2026-10,39,Personal Care and Service,109,4466,43,39-3093.00,43,True,False,True
+claude_ai,2026-10,41,Sales and Related,809,680,206,41-2021.00,254,True,False,True
+claude_ai,2026-10,43,Office and Administrative Support,1029,834,93,43-9061.00,100,True,False,True
+claude_ai,2026-10,45,"Farming, Fishing, and Forestry",5,23359,2,45-1011.00,3,True,False,False
+claude_ai,2026-10,47,Construction and Extraction,14,23438,3,47-2031.00,3,True,False,False
+claude_ai,2026-10,49,"Installation, Maintenance, and Repair",82,17955,30,49-9099.01,30,True,False,False
+claude_ai,2026-10,51,Production,112,10475,43,51-8021.00,43,True,False,True
+claude_ai,2026-10,53,Transportation and Material Moving,44,14575,16,53-6051.07,16,True,False,False
+claude_code,2026-04,11,Management,312,15417,24,11-3051.01,55,True,False,True
+claude_code,2026-04,13,Business and Financial Operations,238,7276,21,13-1111.00,29,True,False,True
+claude_code,2026-04,15,Computer and Mathematical,5846,16120,607,15-1243.01,659,True,False,True
+claude_code,2026-04,17,Architecture and Engineering,611,3644,80,17-3025.00,84,True,False,True
+claude_code,2026-04,19,"Life, Physical, and Social Science",304,16960,52,19-4099.01,55,True,False,True
+claude_code,2026-04,21,Community and Social Service,12,9188,2,21-1013.00,3,True,False,False
+claude_code,2026-04,23,Legal,13,9238,2,23-2093.00,3,True,False,False
+claude_code,2026-04,25,Educational Instruction and Library,201,1695,32,25-4031.00,45,True,False,True
+claude_code,2026-04,27,"Arts, Design, Entertainment, Sports, and Media",450,3968,50,27-3042.00,129,True,False,True
+claude_code,2026-04,29,Healthcare Practitioners and Technical,20,1943,7,29-2052.00,7,True,False,False
+claude_code,2026-04,31,Healthcare Support,22,19347,19,31-1131.00,19,True,True,False
+claude_code,2026-04,33,Protective Service,208,15261,185,33-3012.00,185,True,True,True
+claude_code,2026-04,35,Food Preparation and Serving Related,17,2303,8,35-9031.00,14,True,False,False
+claude_code,2026-04,37,Building and Grounds Cleaning and Maintenance,9,9530,3,37-1011.00,6,True,False,False
+claude_code,2026-04,39,Personal Care and Service,90,4466,65,39-3093.00,65,True,True,False
+claude_code,2026-04,41,Sales and Related,225,9684,100,41-9031.00,123,True,False,True
+claude_code,2026-04,43,Office and Administrative Support,876,834,344,43-9061.00,347,True,False,True
+claude_code,2026-04,45,"Farming, Fishing, and Forestry",6,23359,5,45-1011.00,6,True,True,False
+claude_code,2026-04,47,Construction and Extraction,9,23438,3,47-2031.00,3,True,False,False
+claude_code,2026-04,49,"Installation, Maintenance, and Repair",180,17955,92,49-9099.01,92,True,True,True
+claude_code,2026-04,51,Production,225,10475,176,51-8021.00,176,True,True,True
+claude_code,2026-04,53,Transportation and Material Moving,19,14575,5,53-6051.07,5,True,False,False
+claude_code,2026-05,11,Management,288,15417,26,11-3051.01,55,True,False,True
+claude_code,2026-05,13,Business and Financial Operations,237,15982,19,13-2099.01,21,True,False,True
+claude_code,2026-05,15,Computer and Mathematical,6062,16120,643,15-1243.01,704,True,False,True
+claude_code,2026-05,17,Architecture and Engineering,624,16470,76,17-2199.05,117,True,False,True
+claude_code,2026-05,19,"Life, Physical, and Social Science",313,16786,54,19-1029.01,71,True,False,True
+claude_code,2026-05,21,Community and Social Service,12,12980,2,21-2021.00,2,True,False,False
+claude_code,2026-05,23,Legal,12,9238,3,23-2093.00,3,True,False,False
+claude_code,2026-05,25,Educational Instruction and Library,180,1695,27,25-4031.00,34,True,False,True
+claude_code,2026-05,27,"Arts, Design, Entertainment, Sports, and Media",441,3968,57,27-3042.00,128,True,False,True
+claude_code,2026-05,29,Healthcare Practitioners and Technical,18,1943,4,29-2052.00,4,True,False,False
+claude_code,2026-05,31,Healthcare Support,15,19347,12,31-1131.00,13,True,True,False
+claude_code,2026-05,33,Protective Service,166,15261,149,33-3012.00,149,True,True,True
+claude_code,2026-05,35,Food Preparation and Serving Related,12,2303,4,35-9031.00,9,True,False,False
+claude_code,2026-05,37,Building and Grounds Cleaning and Maintenance,9,9530,3,37-1011.00,6,True,False,False
+claude_code,2026-05,39,Personal Care and Service,67,4466,46,39-3093.00,46,True,True,False
+claude_code,2026-05,41,Sales and Related,224,9684,104,41-9031.00,128,True,False,True
+claude_code,2026-05,43,Office and Administrative Support,789,834,302,43-9061.00,304,True,False,True
+claude_code,2026-05,45,"Farming, Fishing, and Forestry",5,23359,3,45-1011.00,4,True,False,False
+claude_code,2026-05,47,Construction and Extraction,6,23438,2,47-2031.00,2,True,False,False
+claude_code,2026-05,49,"Installation, Maintenance, and Repair",202,17955,103,49-9099.01,103,True,True,True
+claude_code,2026-05,51,Production,233,10475,189,51-8021.00,189,True,True,True
+claude_code,2026-05,53,Transportation and Material Moving,17,14575,5,53-6051.07,5,True,False,False
+claude_code,2026-06,11,Management,303,980,23,11-3021.00,44,True,False,True
+claude_code,2026-06,13,Business and Financial Operations,238,7276,20,13-1111.00,27,True,False,True
+claude_code,2026-06,15,Computer and Mathematical,5834,16120,566,15-1243.01,628,True,False,True
+claude_code,2026-06,17,Architecture and Engineering,608,3644,80,17-3025.00,84,True,False,True
+claude_code,2026-06,19,"Life, Physical, and Social Science",306,16960,46,19-4099.01,50,True,False,True
+claude_code,2026-06,21,Community and Social Service,11,12980,2,21-2021.00,2,True,False,False
+claude_code,2026-06,23,Legal,13,9238,3,23-2093.00,3,True,False,False
+claude_code,2026-06,25,Educational Instruction and Library,191,1695,31,25-4031.00,41,True,False,True
+claude_code,2026-06,27,"Arts, Design, Entertainment, Sports, and Media",451,3968,64,27-3042.00,136,True,False,True
+claude_code,2026-06,29,Healthcare Practitioners and Technical,20,1943,5,29-2052.00,5,True,False,False
+claude_code,2026-06,31,Healthcare Support,17,19347,14,31-1131.00,14,True,True,False
+claude_code,2026-06,33,Protective Service,188,15261,171,33-3012.00,171,True,True,True
+claude_code,2026-06,35,Food Preparation and Serving Related,14,2303,5,35-9031.00,10,True,False,False
+claude_code,2026-06,37,Building and Grounds Cleaning and Maintenance,10,9530,3,37-1011.00,6,True,False,False
+claude_code,2026-06,39,Personal Care and Service,75,4466,51,39-3093.00,52,True,True,False
+claude_code,2026-06,41,Sales and Related,233,9684,101,41-9031.00,124,True,False,True
+claude_code,2026-06,43,Office and Administrative Support,899,834,356,43-9061.00,359,True,False,True
+claude_code,2026-06,45,"Farming, Fishing, and Forestry",6,23359,5,45-1011.00,6,True,True,False
+claude_code,2026-06,47,Construction and Extraction,8,23438,3,47-2031.00,3,True,False,False
+claude_code,2026-06,49,"Installation, Maintenance, and Repair",240,17955,132,49-9099.01,132,True,True,True
+claude_code,2026-06,51,Production,215,10475,166,51-8021.00,166,True,True,True
+claude_code,2026-06,53,Transportation and Material Moving,19,14575,5,53-6051.07,5,True,False,False
+claude_code,2026-07,11,Management,320,15420,29,11-3051.01,62,True,False,True
+claude_code,2026-07,13,Business and Financial Operations,241,7276,24,13-1111.00,31,True,False,True
+claude_code,2026-07,15,Computer and Mathematical,5723,16120,531,15-1243.01,603,True,False,True
+claude_code,2026-07,17,Architecture and Engineering,645,3644,90,17-3025.00,95,True,False,True
+claude_code,2026-07,19,"Life, Physical, and Social Science",316,16960,47,19-4099.01,52,True,False,True
+claude_code,2026-07,21,Community and Social Service,13,12980,2,21-2021.00,3,True,False,False
+claude_code,2026-07,23,Legal,15,9238,3,23-2093.00,3,True,False,False
+claude_code,2026-07,25,Educational Instruction and Library,194,1695,40,25-4031.00,49,True,False,True
+claude_code,2026-07,27,"Arts, Design, Entertainment, Sports, and Media",412,3968,48,27-3042.00,108,True,False,True
+claude_code,2026-07,29,Healthcare Practitioners and Technical,19,1943,5,29-2052.00,5,True,False,False
+claude_code,2026-07,31,Healthcare Support,14,19347,10,31-1131.00,11,True,True,False
+claude_code,2026-07,33,Protective Service,179,15261,161,33-3012.00,161,True,True,True
+claude_code,2026-07,35,Food Preparation and Serving Related,11,18751,5,35-9031.00,8,True,False,False
+claude_code,2026-07,37,Building and Grounds Cleaning and Maintenance,11,9530,3,37-1011.00,7,True,False,False
+claude_code,2026-07,39,Personal Care and Service,72,4466,50,39-3093.00,50,True,True,False
+claude_code,2026-07,41,Sales and Related,217,9684,99,41-9031.00,122,True,False,True
+claude_code,2026-07,43,Office and Administrative Support,936,834,392,43-9061.00,394,True,False,True
+claude_code,2026-07,45,"Farming, Fishing, and Forestry",6,23359,5,45-1011.00,6,True,True,False
+claude_code,2026-07,47,Construction and Extraction,10,23438,4,47-2031.00,4,True,False,False
+claude_code,2026-07,49,"Installation, Maintenance, and Repair",235,17955,118,49-9099.01,118,True,False,True
+claude_code,2026-07,51,Production,224,10475,176,51-8021.00,176,True,True,True
+claude_code,2026-07,53,Transportation and Material Moving,20,14575,6,53-6051.07,6,True,False,False
+claude_code,2026-08,11,Management,335,15420,31,11-3051.01,62,True,False,True
+claude_code,2026-08,13,Business and Financial Operations,252,7276,26,13-1111.00,33,True,False,True
+claude_code,2026-08,15,Computer and Mathematical,5550,16221,544,15-1299.03,599,True,False,True
+claude_code,2026-08,17,Architecture and Engineering,664,3644,95,17-3025.00,100,True,False,True
+claude_code,2026-08,19,"Life, Physical, and Social Science",330,16960,43,19-4099.01,48,True,False,True
+claude_code,2026-08,21,Community and Social Service,14,9188,2,21-1013.00,3,True,False,False
+claude_code,2026-08,23,Legal,20,9238,3,23-2093.00,4,True,False,False
+claude_code,2026-08,25,Educational Instruction and Library,205,1695,44,25-4031.00,52,True,False,True
+claude_code,2026-08,27,"Arts, Design, Entertainment, Sports, and Media",437,3968,49,27-3042.00,106,True,False,True
+claude_code,2026-08,29,Healthcare Practitioners and Technical,21,1943,4,29-2052.00,4,True,False,False
+claude_code,2026-08,31,Healthcare Support,13,19347,9,31-1131.00,10,True,True,False
+claude_code,2026-08,33,Protective Service,184,15261,163,33-3012.00,163,True,True,True
+claude_code,2026-08,35,Food Preparation and Serving Related,10,18751,4,35-9031.00,6,True,False,False
+claude_code,2026-08,37,Building and Grounds Cleaning and Maintenance,13,9513,4,37-1011.00,8,True,False,False
+claude_code,2026-08,39,Personal Care and Service,70,4466,46,39-3093.00,46,True,True,False
+claude_code,2026-08,41,Sales and Related,226,9684,103,41-9031.00,126,True,False,True
+claude_code,2026-08,43,Office and Administrative Support,982,834,390,43-9061.00,394,True,False,True
+claude_code,2026-08,45,"Farming, Fishing, and Forestry",6,23359,5,45-1011.00,6,True,True,False
+claude_code,2026-08,47,Construction and Extraction,11,23438,5,47-2031.00,5,True,False,False
+claude_code,2026-08,49,"Installation, Maintenance, and Repair",273,17955,132,49-9099.01,132,True,False,True
+claude_code,2026-08,51,Production,242,10475,191,51-8021.00,192,True,True,True
+claude_code,2026-08,53,Transportation and Material Moving,23,14575,7,53-6051.07,7,True,False,False
+claude_code,2026-09,11,Management,348,15420,31,11-3051.01,65,True,False,True
+claude_code,2026-09,13,Business and Financial Operations,276,7276,21,13-1111.00,28,True,False,True
+claude_code,2026-09,15,Computer and Mathematical,5535,14642,552,15-1253.00,793,True,False,True
+claude_code,2026-09,17,Architecture and Engineering,655,3644,83,17-3025.00,88,True,False,True
+claude_code,2026-09,19,"Life, Physical, and Social Science",377,16786,63,19-1029.01,79,True,False,True
+claude_code,2026-09,21,Community and Social Service,14,1596,2,21-1014.00,3,True,False,False
+claude_code,2026-09,23,Legal,23,9238,4,23-2093.00,4,True,False,False
+claude_code,2026-09,25,Educational Instruction and Library,221,1695,46,25-4031.00,52,True,False,True
+claude_code,2026-09,27,"Arts, Design, Entertainment, Sports, and Media",447,3968,39,27-3042.00,87,True,False,True
+claude_code,2026-09,29,Healthcare Practitioners and Technical,20,1943,3,29-2052.00,3,True,False,False
+claude_code,2026-09,31,Healthcare Support,12,19347,8,31-1131.00,8,True,True,False
+claude_code,2026-09,33,Protective Service,157,15261,137,33-3012.00,137,True,True,True
+claude_code,2026-09,35,Food Preparation and Serving Related,8,18751,2,35-9031.00,4,True,False,False
+claude_code,2026-09,37,Building and Grounds Cleaning and Maintenance,12,9513,4,37-1011.00,8,True,False,False
+claude_code,2026-09,39,Personal Care and Service,58,4466,36,39-3093.00,36,True,True,False
+claude_code,2026-09,41,Sales and Related,213,9684,93,41-9031.00,116,True,False,True
+claude_code,2026-09,43,Office and Administrative Support,927,834,320,43-9061.00,323,True,False,True
+claude_code,2026-09,45,"Farming, Fishing, and Forestry",6,23359,4,45-1011.00,6,True,True,False
+claude_code,2026-09,47,Construction and Extraction,12,23438,5,47-2031.00,5,True,False,False
+claude_code,2026-09,49,"Installation, Maintenance, and Repair",286,17955,133,49-9099.01,133,True,False,True
+claude_code,2026-09,51,Production,270,10475,219,51-8021.00,220,True,True,True
+claude_code,2026-09,53,Transportation and Material Moving,21,14575,6,53-6051.07,6,True,False,False
+claude_code,2026-10,11,Management,403,15420,30,11-3051.01,66,True,False,True
+claude_code,2026-10,13,Business and Financial Operations,361,8940,35,13-1081.00,37,True,False,True
+claude_code,2026-10,15,Computer and Mathematical,5073,16221,526,15-1299.03,571,True,False,True
+claude_code,2026-10,17,Architecture and Engineering,605,3644,73,17-3025.00,80,True,False,True
+claude_code,2026-10,19,"Life, Physical, and Social Science",380,16786,53,19-1029.01,67,True,False,True
+claude_code,2026-10,21,Community and Social Service,19,9188,2,21-1013.00,4,True,False,False
+claude_code,2026-10,23,Legal,27,3773,5,23-1011.00,11,True,False,False
+claude_code,2026-10,25,Educational Instruction and Library,287,1695,58,25-4031.00,65,True,False,True
+claude_code,2026-10,27,"Arts, Design, Entertainment, Sports, and Media",554,3968,39,27-3042.00,86,True,False,True
+claude_code,2026-10,29,Healthcare Practitioners and Technical,27,1943,3,29-2052.00,3,True,False,False
+claude_code,2026-10,31,Healthcare Support,16,19347,8,31-1131.00,9,True,False,False
+claude_code,2026-10,33,Protective Service,180,15261,156,33-3012.00,156,True,True,True
+claude_code,2026-10,35,Food Preparation and Serving Related,10,2303,2,35-9031.00,4,True,False,False
+claude_code,2026-10,37,Building and Grounds Cleaning and Maintenance,15,9513,5,37-1011.00,10,True,False,False
+claude_code,2026-10,39,Personal Care and Service,67,4466,31,39-3093.00,31,True,False,False
+claude_code,2026-10,41,Sales and Related,220,9684,68,41-9031.00,90,True,False,True
+claude_code,2026-10,43,Office and Administrative Support,987,834,285,43-9061.00,290,True,False,True
+claude_code,2026-10,45,"Farming, Fishing, and Forestry",11,23359,7,45-1011.00,10,True,True,False
+claude_code,2026-10,47,Construction and Extraction,15,23438,6,47-2031.00,6,True,False,False
+claude_code,2026-10,49,"Installation, Maintenance, and Repair",331,17955,169,49-9099.01,169,True,True,True
+claude_code,2026-10,51,Production,229,10475,164,51-8021.00,165,True,True,True
+claude_code,2026-10,53,Transportation and Material Moving,29,14575,8,53-6051.07,8,True,False,False
