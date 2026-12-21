@@ -11,6 +11,14 @@
 
 [方法、来源与数据许可](REPRODUCE.md)
 
+## 跨平台排名
+
+限定同一批 756 个 SOC 代码，微软适用性排名与新版 Anthropic 暴露度排名在前 50 名中重合 13 个，在前 76 名中重合 25 个。旧版对应 14 个和 22 个。改变分界会改变判断，两种指标的产品、任务定义和时期也不同。
+
+[ai_applicability_scores.csv](ai_applicability_scores.csv) · `python3 platforms.py`
+
+Kiran Tomlinson, Sonia Jaffe, Will Wang, Scott Counts and Siddharth Suri. [Working with AI](https://arxiv.org/abs/2507.07935), 2026. [Microsoft source snapshot](https://github.com/microsoft/working-with-ai/tree/550c00c9d1b054ac78b87da3a26165bace334779) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original applicability scores are included unchanged. Rankings and comparisons are derived here.
+
 ## 复算
 
 在本目录使用 Python 3.10 或以上版本运行，保留断言。英文页提供方法和来源。

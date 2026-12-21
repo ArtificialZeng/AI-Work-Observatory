@@ -24,6 +24,11 @@ Four studies trace a published percentage back to its release, task, channel and
 * **TaskLabels**　The rank uses published labels. The most common associated task can be performed by people in many different occupations.
 * **Coverage**　The six months begin with the first cumulative crossing. New task IDs can accumulate even when monthly coverage falls. Published values can round to zero.
 
+## Additional checks
+
+* [Cross-platform comparison](studies/SameData/README.md) · [CSV](studies/SameData/ai_applicability_scores.csv)
+* [Which labels cover debugging?](studies/OneTask/README.md) · [CSV](studies/OneTask/debug_inputs.csv)
+
 ## Reproduce offline
 
 Download the [complete repository](https://github.com/ArtificialZeng/AI-Work-Observatory/archive/refs/heads/main.zip) and open the HTML files locally. The following commands run from the repository root with Python 3.10 or later. Each study lists its source versions, optional retrieval steps and checksums.

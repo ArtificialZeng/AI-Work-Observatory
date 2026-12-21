@@ -24,6 +24,11 @@
 * **TaskLabels**　此处比较的是任务映射后的标签。不同职业的人都可能做同一项任务，无法推断实际用户的职业分布。可在原表逐月切换渠道核对。
 * **Coverage**　从累计首次达标当月算起，观察六个月。累计任务只增不减，月度任务却可能减少。份额四舍五入为零也不代表从未使用。
 
+## 延伸复核
+
+* [跨平台排名](studies/SameData/README.zh-CN.md) · [CSV](studies/SameData/ai_applicability_scores.csv)
+* [调试产物分布在哪些标签下](studies/OneTask/README.zh-CN.md) · [CSV](studies/OneTask/debug_inputs.csv)
+
 ## 离线复算
 
 下载[完整仓库](https://github.com/ArtificialZeng/AI-Work-Observatory/archive/refs/heads/main.zip)，解压后在浏览器中打开 HTML。在仓库根目录运行以下命令，需 Python 3.10 或以上版本。各专题列出来源、版本和校验值。

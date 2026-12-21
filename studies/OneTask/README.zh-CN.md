@@ -9,6 +9,12 @@
 
 [数据](guard.csv) · [离线报告](https://github.com/ArtificialZeng/AI-Work-Observatory/raw/refs/heads/main/studies/OneTask/OneTask.html) · [SHA256SUMS](SHA256SUMS)
 
+## 调试产物分布在哪些标签下
+
+按公开份额估算，七个月中软件开发者标签占修复代码或调试产物的 5.36% 至 7.48%。2026 年 10 月该数值为 5.83%，将程序员、软件开发与测试标签合计为 38.35%，计算机与数学大类为 82.28%。按各标签份额乘以标签内调试比例再除以总体调试比例。存在舍入误差，不能识别使用者身份。
+
+[debug_inputs.csv](debug_inputs.csv) · `python3 debug.py`
+
 ## 复算
 
 在本目录使用 Python 3.10 或以上版本运行，保留断言。英文页提供方法和来源。
