@@ -11,6 +11,12 @@ The percentages compare published aggregates. Occupational labels cannot tell us
 
 [988 groups](groups.csv) · [Country panel](fixed.csv) · [Channel comparisons](panels.csv)
 
+## Which labels cover debugging?
+
+The software developers label accounts for an estimated 5.36% to 7.48% of code-fix or debugging artifacts in seven global Claude Code months. In October 2026 this estimate is 5.83%, rising to 38.35% for programmers, developers and testers together and 82.28% for the computer and mathematical group. Multiply each label share by its within-label debug rate and divide by the global debug rate. The public values are rounded. Provide the original claude_code.csv as an optional argument to check the extract against its source.
+
+[debug_inputs.csv](debug_inputs.csv) · `python3 debug.py`
+
 ## Check the result
 
 Run from this folder with Python 3.10 or later and assertions enabled.

@@ -13,6 +13,14 @@ The releases revise a measure applied to the same usage period. The 2.65 million
 
 [Methods, sources and terms](REPRODUCE.md)
 
+## Cross-platform comparison
+
+Across the same 756 SOC codes, Microsoft’s applicability ranking and the revised Anthropic exposure ranking share 13 of the top 50 and 25 of the top 76. The corresponding counts for the prior version are 14 and 22. The apparent direction changes with the cutoff. We use midranks. The measures cover different products, task definitions and observation periods.
+
+[ai_applicability_scores.csv](ai_applicability_scores.csv) · `python3 platforms.py`
+
+Kiran Tomlinson, Sonia Jaffe, Will Wang, Scott Counts and Siddharth Suri. [Working with AI](https://arxiv.org/abs/2507.07935), 2026. [Microsoft source snapshot](https://github.com/microsoft/working-with-ai/tree/550c00c9d1b054ac78b87da3a26165bace334779) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original applicability scores are included unchanged. Rankings and comparisons are derived here.
+
 ## Check the result
 
 Run from this folder with Python 3.10 or later and assertions enabled.
