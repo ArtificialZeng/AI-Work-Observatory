@@ -53,3 +53,11 @@ Of 48 occupations, 15 met the coverage threshold every month. **14** did so with
 For the six months starting at the first cumulative crossing, we intersected positive task IDs across all six months. Financial managers needed five of 17 tasks. The monthly counts from March through August 2026 were 5, 6, 6, 6, 5 and 5. Only four appeared every month. Published precision affects visibility. The task labels cannot identify individual users or changes in employment.
 
 Run from this folder [`python3 same_tasks.py`](same_tasks.py).
+
+## How much depends on ties in published task shares?
+
+In April 2024, 42 occupations met the 25% threshold across 979 tasks with a positive displayed share. In October 2026 the figures were 71 and 1,267. What happens if we keep only the highest-ranked **936** tasks each month, the smallest positive task count in the series?
+
+The exact range over all tie choices is **16–42** occupations at the start and **26–71** at the end. These ranges overlap. The shares printed to two decimal places cannot establish the direction under this fixed-count rule. For each occupation the script counts how many tasks are strictly above the cutoff, then assigns all available slots among tied tasks to find the two extremes. The file includes 624 and 468 slots as sensitivity checks. This is a change of definition. The unfiltered counts remain 42 and 71.
+
+[CSV](tied_tasks.csv) · [`python3 tied_tasks.py`](tied_tasks.py)
