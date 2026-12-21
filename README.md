@@ -33,6 +33,8 @@ Four studies trace a published percentage back to its release, task, channel and
 
 * [Where do the two rankings disagree?](studies/SameData/README.md)　About **77%** of squared rank differences between Microsoft and Anthropic remain within broad occupation groups.
 
+* [How much depends on ties in published task shares?](studies/Coverage/README.md) · [CSV](studies/Coverage/tied_tasks.csv)
+
 ## Reproduce offline
 
 Download the [complete repository](https://github.com/ArtificialZeng/AI-Work-Observatory/archive/refs/heads/main.zip) and open the HTML files locally. The following commands run from the repository root with Python 3.10 or later. Each study lists its source versions, optional retrieval steps and checksums.
@@ -41,7 +43,7 @@ Download the [complete repository](https://github.com/ArtificialZeng/AI-Work-Obs
 (cd studies/SameData && python3 audit.py && python3 verify_coverage.py && python3 weights.py && python3 commas.py && python3 within_groups.py)
 (cd studies/OneTask && python3 focus.py && python3 verify_groups.py && python3 taskrank.py && python3 reissue.py && python3 fixed.py && python3 geography_windows.py)
 (cd studies/TaskLabels && python3 check.py)
-(cd studies/Coverage && python3 persist.py && python3 same_tasks.py)
+(cd studies/Coverage && python3 persist.py && python3 same_tasks.py && python3 tied_tasks.py)
 ~~~
 
 Independent analysis of public data, collected by 21 December 2026 UTC. Source credits and data terms appear in the individual studies. The original providers have not endorsed these interpretations.

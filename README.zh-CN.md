@@ -33,6 +33,8 @@
 
 * [两种排名的分歧发生在哪里？](studies/SameData/README.zh-CN.md)　微软与 Anthropic 排名差的平方和中，约 **77%** 来自职业大类内部差异。
 
+* [任务份额并列时，能确定有多少职业达标吗？](studies/Coverage/README.zh-CN.md) · [CSV](studies/Coverage/tied_tasks.csv)
+
 ## 离线复算
 
 下载[完整仓库](https://github.com/ArtificialZeng/AI-Work-Observatory/archive/refs/heads/main.zip)，解压后在浏览器中打开 HTML。在仓库根目录运行以下命令，需 Python 3.10 或以上版本。各专题列出来源、版本和校验值。
@@ -41,7 +43,7 @@
 (cd studies/SameData && python3 audit.py && python3 verify_coverage.py && python3 weights.py && python3 commas.py && python3 within_groups.py)
 (cd studies/OneTask && python3 focus.py && python3 verify_groups.py && python3 taskrank.py && python3 reissue.py && python3 fixed.py && python3 geography_windows.py)
 (cd studies/TaskLabels && python3 check.py)
-(cd studies/Coverage && python3 persist.py && python3 same_tasks.py)
+(cd studies/Coverage && python3 persist.py && python3 same_tasks.py && python3 tied_tasks.py)
 ~~~
 
 独立分析使用截至 2026 年 12 月 21 日 UTC 采集的公开数据。署名与数据许可见各专题。结论由本项目负责。
