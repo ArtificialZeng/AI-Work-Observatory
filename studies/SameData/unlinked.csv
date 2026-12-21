@@ -1,0 +1,35 @@
+target_task,onet_subcodes,march,december,has_link_if_lowercased
+"Analyze records, examination information, or test results to diagnose medical conditions.",29-1214.00,0.7239,0.7241,0
+"Answer customers' questions about services, prices, availability, or credit terms.",41-3091.00,0.7239,0.7241,0
+"Attend sales or trade meetings or read related publications to obtain information about market conditions, business trends, regulations, or industry developments.",41-3091.00,0.7239,0.7241,0
+"Collect and record patient information, such as medical history or examination results, in electronic or handwritten medical records.",29-1214.00,0.0,0.7241,0
+Consult with clients after sales or contract signings to resolve problems and provide ongoing support.,41-3091.00,0.7239,0.7241,0
+Contact prospective or existing customers to discuss how services can meet their needs.,41-3091.00,0.7239,0.7241,0
+"Design databases to support healthcare applications, ensuring security, performance and reliability.",29-9021.00,0.0,0.7241,0
+"Develop data model describing data elements and their use, following procedures and using pen, template or computer software.",15-1243.00,0.0,0.7241,0
+"Develop or update project plans including information such as objectives, technologies, schedules, funding, and staffing.",13-1082.00,0.7239,0.7241,0
+Develop sales presentations or proposals to explain service specifications.,41-3091.00,0.7239,0.7241,0
+"Diagnose medical conditions of patients, using records, reports, test results, or examination information.",29-1212.00,0.7239,0.7241,0
+Evaluate employee performance.,51-1011.00,0.7239,0.7241,0
+"Identify prospective customers using business directories, leads from clients, or information from conferences or trade shows.",41-3091.00,0.7239,0.7241,0
+Identify relationships and trends or any factors that could affect the results of research.,15-2051.00,0.7239,0.7241,0
+"Inform financial decisions by analyzing financial information to forecast business, industry, or economic conditions.",13-2054.00,0.7239,0.7241,0
+Maintain customer records using automated systems.,41-3091.00,0.7239,0.7241,0
+Make travel arrangements for attorneys.,43-6012.00,0.7239,0.7241,0
+"Monitor market conditions, innovations, and competitors' services, prices, and sales.",41-3091.00,0.7239,0.7241,0
+Monitor project milestones and deliverables.,13-1082.00,0.7239,0.7241,0
+"Obtain and record patient information, including patient identification, medical history, and examination results.",29-1212.00,0.7239,0.7241,0
+Operate equipment such as computers or audio-visual aids to supplement presentations.,25-3031.00,0.7239,0.7241,0
+Oversee performance of risk assessment or execution of system tests to ensure the functioning of data processing activities or security measures.,15-1299.05,0.7239,0.7241,0
+"Perform general administrative tasks, such as answering telephones, scheduling appointments, and ordering supplies or equipment.",43-3021.00,0.7239,0.7241,0
+"Prepare course materials, such as syllabi, homework assignments, or handouts.",25-1113.00,0.0,0.7241,0
+Prepare reports of findings and recommendations.,43-4041.00,0.7239,0.7241,0
+"Prepare, administer, or grade assignments to evaluate students' progress.",25-2055.00,0.7239,0.7241,0
+Review manuscripts for publication in professional journals.,25-1123.00,0.7239,0.7241,0
+Schedule appointments with clients.,13-2082.00,0.7239,0.7241,0
+Schedule medical appointments for patients.,29-2072.00,0.7239,0.7241,0
+"Select and obtain materials and supplies, such as textbooks or laboratory equipment.",25-1113.00,0.0,0.7241,0
+"Verify that all regulatory policies and procedures have been documented, implemented, and communicated.",11-9199.02,0.7239,0.7241,0
+"Write and code logical and physical database descriptions, and specify identifiers of database to management system or direct others in coding descriptions.",15-1243.00,0.0,0.7241,0
+"Write interesting and effective press releases, prepare information for media kits, and develop and maintain company internet or intranet Web pages.",11-2033.00,0.7263,0.7263,1
+"Write or maintain archived procedures, procedural codes, or queries for applications.",29-9021.00,0.7239,0.7241,0

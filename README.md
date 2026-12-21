@@ -1,0 +1,38 @@
+# AI and work
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
+
+## What does an occupation label measure?
+
+Four studies trace a published percentage back to its release, task, channel and time window. These are aggregate usage and exposure measures. Jobs and users are unobserved.
+
+![AI and work](overview.svg)
+
+## Explore the results
+
+| Study | Finding | Evidence |
+| --- | --- | --- |
+| [A ranking moves from 73rd to fourth](studies/SameData/README.md) | Across 756 comparable occupations, the exposure score for software developers went from 28.80% to 68.94% in two published versions. | [Data](studies/SameData/revisions.csv) · [Offline report](https://github.com/ArtificialZeng/AI-Work-Observatory/raw/refs/heads/main/studies/SameData/SameData.html) |
+| [One task dominates a protective services label](studies/OneTask/README.md) | For seven months in Claude Code, task 15261 represented 86.7% to 91.0% of the published protective services group share. | [Data](studies/OneTask/guard.csv) · [Offline report](https://github.com/ArtificialZeng/AI-Work-Observatory/raw/refs/heads/main/studies/OneTask/OneTask.html) |
+| [Why coatroom attendants ranked ahead of developers](studies/TaskLabels/README.md) | In the May 2026 first-party API table, the attendants label ranked 16th. Software developers tied for 44th. | [Data](studies/TaskLabels/comparison.csv) · [Offline report](https://github.com/ArtificialZeng/AI-Work-Observatory/raw/refs/heads/main/studies/TaskLabels/TaskLabels.html) |
+| [Does cumulative coverage persist each month?](studies/Coverage/README.md) | Among 48 newly qualifying occupations with six complete months, 15 met the 25% task threshold in every month and 10 in none. | [Data](studies/Coverage/window.csv) · [Offline report](https://github.com/ArtificialZeng/AI-Work-Observatory/raw/refs/heads/main/studies/Coverage/Coverage.html) |
+
+## What to keep in mind
+
+* **SameData**　The releases revise a measure applied to the same usage period. The 2.65 million jobs in eight newly above-threshold categories are employment weights. The data cannot measure layoffs.
+* **OneTask**　The percentages compare published aggregates. Occupational labels cannot tell us who used the product. A separate fixed panel of 86 countries shows a falling top-five share in 15 of 20 overlapping 12-month windows.
+* **TaskLabels**　The rank uses published labels. The most common associated task can be performed by people in many different occupations.
+* **Coverage**　The six months begin with the first cumulative crossing. New task IDs can accumulate even when monthly coverage falls. Published values can round to zero.
+
+## Reproduce offline
+
+Download the [complete repository](https://github.com/ArtificialZeng/AI-Work-Observatory/archive/refs/heads/main.zip) and open the HTML files locally. The following commands run from the repository root with Python 3.10 or later. Each study lists its source versions, optional retrieval steps and checksums.
+
+~~~sh
+(cd studies/SameData && python3 audit.py && python3 verify_coverage.py && python3 weights.py && python3 commas.py)
+(cd studies/OneTask && python3 focus.py && python3 verify_groups.py && python3 taskrank.py && python3 reissue.py && python3 fixed.py && python3 geography_windows.py)
+(cd studies/TaskLabels && python3 check.py)
+(cd studies/Coverage && python3 persist.py)
+~~~
+
+Independent analysis of public data, collected by 21 December 2026 UTC. Source credits and data terms appear in the individual studies. The original providers have not endorsed these interpretations.

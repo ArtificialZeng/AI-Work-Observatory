@@ -1,0 +1,159 @@
+soc,task,text,type,date
+31-1131.00,19341,Turn or reposition bedridden patients.,Core,08/2020
+31-1131.00,19317,"Answer patient call signals, signal lights, bells, or intercom systems to determine patients' needs.",Core,08/2020
+31-1131.00,19325,Feed patients or assist patients to eat or drink.,Core,08/2020
+31-1131.00,19327,"Measure and record food and liquid intake or urinary and fecal output, reporting changes to medical or nursing staff.",Core,08/2020
+31-1131.00,19331,"Provide physical support to assist patients to perform daily living activities, such as getting out of bed, bathing, dressing, using the toilet, standing, walking, or exercising.",Core,08/2020
+31-1131.00,19324,"Document or otherwise report observations of patient behavior, complaints, or physical symptoms to nurses.",Core,08/2020
+31-1131.00,19334,Remind patients to take medications or nutritional supplements.,Core,08/2020
+31-1131.00,19336,"Review patients' dietary restrictions, food allergies, and preferences to ensure patient receives appropriate diet.",Core,08/2020
+31-1131.00,19342,"Undress, wash, and dress patients who are unable to do so for themselves.",Core,08/2020
+31-1131.00,19328,"Observe or examine patients to detect symptoms that may require medical attention, such as bruises, open wounds, or blood in urine.",Core,08/2020
+31-1131.00,19346,"Lift or assist others to lift patients to move them on or off beds, examination tables, surgical tables, or stretchers.",Core,08/2020
+31-1131.00,19339,"Supply, collect, or empty bedpans.",Core,08/2020
+31-1131.00,19323,Communicate with patients to ascertain feelings or need for assistance or social and emotional support.,Core,08/2020
+31-1131.00,19333,"Record vital signs, such as temperature, blood pressure, pulse, or respiration rate, as directed by medical or nursing staff.",Core,08/2020
+31-1131.00,19326,"Gather information from caregivers, nurses, or physicians about patient condition, treatment plans, or appropriate activities.",Core,08/2020
+31-1131.00,19343,"Wash, groom, shave, or drape patients to prepare them for surgery, treatment, or examination.",Core,08/2020
+31-1131.00,19330,Prepare or serve food trays.,Core,08/2020
+31-1131.00,19320,Change bed linens or make beds.,Core,08/2020
+31-1131.00,19344,"Exercise patients who are comatose, paralyzed, or have restricted mobility.",Core,08/2020
+31-1131.00,19335,"Restock patient rooms with personal hygiene items, such as towels, washcloths, soap, or toilet paper.",Core,08/2020
+31-1131.00,19321,"Clean and sanitize patient rooms, bathrooms, examination rooms, or other patient areas.",Core,08/2020
+31-1131.00,19319,Assist nurses or physicians in the operation of medical equipment or provision of patient care.,Core,08/2020
+31-1131.00,19332,Record height or weight of patients.,Core,08/2020
+31-1131.00,19340,"Transport patients to treatment units, testing units, operating rooms, or other areas, using wheelchairs, stretchers, or moveable beds.",Core,08/2020
+31-1131.00,19322,"Collect specimens, such as urine, feces, or sputum.",Core,08/2020
+31-1131.00,19347,"Provide information, such as directions, visiting hours, or patient status information to visitors or callers.",Core,08/2020
+31-1131.00,19329,Position or hold patients in position for surgical preparation.,Supplemental,08/2020
+31-1131.00,19337,"Set up treating or testing equipment, such as oxygen tents, portable radiograph (x-ray) equipment, or overhead irrigation bottles, as directed by a physician or nurse.",Supplemental,08/2020
+31-1131.00,19316,"Administer medications or treatments, such as catheterizations, suppositories, irrigations, enemas, massages, or douches, as directed by a physician or nurse.",Supplemental,08/2020
+31-1131.00,19318,"Apply clean dressings, slings, stockings, or support bandages, under direction of nurse or physician.",Supplemental,08/2020
+31-1131.00,19338,"Stock or issue medical supplies, such as dressing packs or treatment trays.",Supplemental,08/2020
+31-1131.00,19345,Explain medical instructions to patients or family members.,Supplemental,08/2020
+31-1131.00,19348,"Transport specimens, laboratory items, or pharmacy items, ensuring proper documentation and delivery to authorized personnel.",Supplemental,08/2020
+33-3012.00,15252,Conduct head counts to ensure that each prisoner is present.,Core,08/2023
+33-3012.00,15254,"Inspect conditions of locks, window bars, grills, doors, and gates at correctional facilities to ensure security and help prevent escapes.",Core,08/2023
+33-3012.00,15253,"Monitor conduct of prisoners in housing unit, or during work or recreational activities, according to established policies, regulations, and procedures, to prevent escape or violence.",Core,08/2023
+33-3012.00,15256,"Search prisoners and vehicles and conduct shakedowns of cells for valuables and contraband, such as weapons or drugs.",Core,08/2023
+33-3012.00,2102,Guard facility entrances to screen visitors.,Core,08/2023
+33-3012.00,15255,"Record information, such as prisoner identification, charges, and incidents of inmate disturbance, keeping daily logs of prisoner activities.",Core,08/2023
+33-3012.00,2104,Inspect mail for the presence of contraband.,Core,08/2023
+33-3012.00,2117,Maintain records of prisoners' identification and charges.,Core,08/2023
+33-3012.00,2107,"Use weapons, handcuffs, and physical force to maintain discipline and order among prisoners.",Core,08/2023
+33-3012.00,15261,"Use nondisciplinary tools and equipment, such as a computer.",Core,08/2023
+33-3012.00,2108,"Conduct fire, safety, and sanitation inspections.",Core,08/2023
+33-3012.00,2105,"Take prisoners into custody and escort to locations within and outside of facility, such as visiting room, courtroom, or airport.",Core,08/2023
+33-3012.00,15258,Participate in required job training.,Core,08/2023
+33-3012.00,15259,"Serve meals, distribute commissary items, and dispense prescribed medication to prisoners.",Core,08/2023
+33-3012.00,2110,Settle disputes between inmates.,Core,08/2023
+33-3012.00,2109,"Provide to supervisors oral and written reports of the quality and quantity of work performed by inmates, inmate disturbances and rule violations, and unusual occurrences.",Core,08/2023
+33-3012.00,2111,"Drive passenger vehicles and trucks used to transport inmates to other institutions, courtrooms, hospitals, and work sites.",Core,08/2023
+33-3012.00,15260,"Counsel inmates and respond to legitimate questions, concerns, and requests.",Core,08/2023
+33-3012.00,2113,"Assign duties to inmates, providing instructions as needed.",Core,08/2023
+33-3012.00,2114,"Issue clothing, tools, and other authorized items to inmates.",Core,08/2023
+33-3012.00,2112,"Arrange daily schedules for prisoners, including library visits, work assignments, family visits, and counseling appointments.",Core,08/2023
+33-3012.00,2103,Search for and recapture escapees.,Supplemental,08/2023
+33-3012.00,15257,Process or book convicted individuals into prison.,Supplemental,08/2023
+33-3012.00,2118,Supervise and coordinate work of other correctional service officers.,Supplemental,08/2023
+33-3012.00,23976,"Take fingerprints of arrestees, prisoners, or the general public.",Supplemental,08/2023
+33-3012.00,2116,"Investigate crimes that have occurred within an institution, or assist police in their investigations of crimes and inmates.",Supplemental,08/2023
+33-3012.00,2119,"Sponsor inmate recreational activities, such as newspapers and self-help groups.",Supplemental,08/2023
+37-1011.00,9533,"Supervise in-house services, such as laundries, maintenance and repair, dry cleaning, or valet services.",Core,08/2020
+37-1011.00,9520,"Select the most suitable cleaning materials for different types of linens, furniture, flooring, and surfaces.",Core,08/2020
+37-1011.00,9534,"Advise managers, desk clerks, or admitting personnel of rooms ready for occupancy.",Core,08/2020
+37-1011.00,9513,Inspect work performed to ensure that it meets specifications and established standards.,Core,08/2020
+37-1011.00,9515,Perform or assist with cleaning duties as necessary.,Core,08/2020
+37-1011.00,9514,Plan and prepare employee work schedules.,Core,08/2020
+37-1011.00,9527,Establish and implement operational standards and procedures for the departments supervised.,Core,08/2020
+37-1011.00,9519,Inspect and evaluate the physical condition of facilities to determine the type of work required.,Core,08/2020
+37-1011.00,9524,Inventory stock to ensure that supplies and equipment are available in adequate amounts.,Core,08/2020
+37-1011.00,9522,Issue supplies and equipment to workers.,Core,08/2020
+37-1011.00,9523,Forecast necessary levels of staffing and stock at different times to facilitate effective scheduling and ordering.,Core,08/2020
+37-1011.00,20130,Check and maintain equipment to ensure that it is in working order.,Core,08/2020
+37-1011.00,9531,"Maintain required records of work hours, budgets, payrolls, and other information.",Core,08/2020
+37-1011.00,9512,"Direct activities for stopping the spread of infections in facilities, such as hospitals.",Core,08/2020
+37-1011.00,9528,"Recommend or arrange for additional services, such as painting, repair work, renovations, and the replacement of furnishings and equipment.",Core,08/2020
+37-1011.00,9517,Coordinate activities with other departments to ensure that services are provided in an efficient and timely manner.,Core,08/2020
+37-1011.00,9516,"Investigate complaints about service and equipment, and take corrective action.",Core,08/2020
+37-1011.00,9521,"Instruct staff in work policies and procedures, and the use and maintenance of equipment.",Core,08/2020
+37-1011.00,9529,"Select and order or purchase new equipment, supplies, or furnishings.",Core,08/2020
+37-1011.00,9536,"Prepare reports on activity, personnel, and information, such as occupancy, hours worked, facility usage, work performed, and departmental expenses.",Core,08/2020
+37-1011.00,9526,"Confer with staff to resolve performance and personnel problems, and to discuss company policies.",Core,08/2020
+37-1011.00,9525,"Evaluate employee performance and recommend personnel actions, such as promotions, transfers, and dismissals.",Core,08/2020
+37-1011.00,9530,Recommend changes that could improve service and increase operational efficiency.,Core,08/2020
+37-1011.00,9535,"Perform financial tasks, such as estimating costs and preparing and managing budgets.",Supplemental,08/2020
+37-1011.00,9532,"Screen job applicants, and hire new employees.",Supplemental,08/2020
+37-1011.00,20131,"Perform grounds maintenance tasks, such as removing snow and mowing the lawn.",Supplemental,08/2020
+39-3093.00,4476,"Provide towels and sheets to clients in public baths, steam rooms, and restrooms.",Core,07/2011
+39-3093.00,4465,"Assign dressing room facilities, locker space, or clothing containers to patrons of athletic or bathing establishments.",Core,07/2011
+39-3093.00,4467,"Check supplies to ensure adequate availability, and order new supplies when necessary.",Core,07/2011
+39-3093.00,4472,"Monitor patrons' facility use to ensure that rules and regulations are followed, and safety and order are maintained.",Core,07/2011
+39-3093.00,20134,Clean facilities such as floors or locker rooms.,Core,07/2011
+39-3093.00,4466,"Answer customer inquiries or explain cost, availability, policies, and procedures of facilities.",Core,07/2011
+39-3093.00,4468,Refer guest problems or complaints to supervisors.,Core,07/2011
+39-3093.00,4484,Maintain a lost-and-found collection.,Core,07/2011
+39-3093.00,4469,"Clean and polish footwear, using brushes, sponges, cleaning fluid, polishes, waxes, liquid or sole dressing, and daubers.",Supplemental,07/2011
+39-3093.00,4474,"Activate emergency action plans and administer first aid, as necessary.",Supplemental,07/2011
+39-3093.00,4473,"Procure beverages, food, and other items as requested.",Supplemental,07/2011
+39-3093.00,4477,Collect soiled linen or clothing for laundering.,Supplemental,07/2011
+39-3093.00,4475,"Store personal possessions for patrons, issue claim checks for articles stored, and return articles on receipt of checks.",Supplemental,07/2011
+39-3093.00,4471,Operate washing machines and dryers to clean soiled apparel and towels.,Supplemental,07/2011
+39-3093.00,4482,"Maintain inventories of clothing or uniforms, accessories, equipment, or linens.",Supplemental,07/2011
+39-3093.00,4479,Attend to needs of athletic teams in clubhouses.,Supplemental,07/2011
+39-3093.00,4480,Provide assistance to patrons by performing duties such as opening doors or carrying bags.,Supplemental,07/2011
+39-3093.00,4478,Operate controls that regulate temperatures or room environments.,Supplemental,07/2011
+39-3093.00,4483,"Issue gym clothes, uniforms, towels, athletic equipment, and special athletic apparel.",Supplemental,07/2011
+39-3093.00,4486,"Provide or arrange for services such as clothes pressing, cleaning, or repair.",Supplemental,07/2011
+39-3093.00,4470,"Report and document safety hazards, potentially hazardous conditions, and unsafe practices and procedures.",Supplemental,07/2011
+39-3093.00,4481,Stencil identifying information on equipment.,Supplemental,07/2011
+39-3093.00,4485,Set up various apparatus or athletic equipment.,Supplemental,07/2011
+49-9099.01,17934,Monitor and adjust operations of geothermal power plant equipment or systems.,Core,08/2020
+49-9099.01,17955,"Prepare and maintain logs, reports, or other documentation of work performed.",Core,08/2020
+49-9099.01,17932,"Identify and correct malfunctions of geothermal plant equipment, electrical systems, instrumentation, or controls.",Core,08/2020
+49-9099.01,17950,Collect and record data associated with operating geothermal power plants or well fields.,Core,08/2020
+49-9099.01,17951,Determine whether emergency or auxiliary systems will be needed to keep properties heated or cooled in extreme weather conditions.,Core,08/2020
+49-9099.01,17946,"Perform pre- and post-installation pressure, flow, and related tests of vertical and horizontal geothermal loop piping.",Core,08/2020
+49-9099.01,17942,"Identify equipment options, such as compressors, and make appropriate selections.",Core,08/2020
+49-9099.01,17935,Adjust power production systems to meet load and distribution demands.,Supplemental,08/2020
+49-9099.01,17944,"Maintain electrical switchgear, process controls, transmitters, gauges, and control equipment in accordance with geothermal plant procedures.",Supplemental,08/2020
+49-9099.01,17937,Calculate heat loss and heat gain factors for residential properties to determine heating and cooling required by installed geothermal systems.,Supplemental,08/2020
+49-9099.01,17945,"Maintain, calibrate, or repair plant instrumentation, control, and electronic devices in geothermal plants.",Supplemental,08/2020
+49-9099.01,17952,Install and maintain geothermal plant electrical protection equipment.,Supplemental,08/2020
+49-9099.01,17938,"Design and lay out geothermal heat systems according to property characteristics, heating and cooling requirements, piping and equipment requirements, applicable regulations, or other factors.",Supplemental,08/2020
+49-9099.01,17943,Install and maintain geothermal system instrumentation or controls.,Supplemental,08/2020
+49-9099.01,17941,"Prepare newly installed geothermal heat systems for operation by flushing, purging, or other actions.",Supplemental,08/2020
+49-9099.01,17957,"Weld piping, such as high density polyethylene (HDPE) piping, using techniques such as butt, socket, side-wall, and electro-fusion welding.",Supplemental,08/2020
+49-9099.01,17956,"Test water sources for factors, such as flow volume and contaminant presence.",Supplemental,08/2020
+49-9099.01,17933,"Install, maintain, or repair ground or water source-coupled heat pumps to heat and cool residential or commercial building air or water.",Supplemental,08/2020
+49-9099.01,17953,Integrate hot water heater systems with geothermal heat exchange systems.,Supplemental,08/2020
+49-9099.01,17939,Determine the type of geothermal loop system most suitable to a specific property and its heating and cooling needs.,Supplemental,08/2020
+49-9099.01,17940,Dig trenches for system piping to appropriate depths and lay piping in trenches.,Supplemental,08/2020
+49-9099.01,17949,Apply coatings or operate systems to mitigate corrosion of geothermal plant equipment or structures.,Supplemental,08/2020
+49-9099.01,17936,Backfill piping trenches to protect pipes from damage.,Supplemental,08/2020
+49-9099.01,17954,"Operate equipment, such as excavators, backhoes, rock hammers, trench compactors, pavement saws, grout mixers or pumps, geothermal loop reels, and coil tubing units (CTU).",Supplemental,08/2020
+51-8021.00,10468,"Operate or tend stationary engines, boilers, and auxiliary equipment, such as pumps, compressors, or air-conditioning equipment, to supply and maintain steam or heat for buildings, marine vessels, or pneumatic tools.",Core,08/2023
+51-8021.00,10471,"Activate valves to maintain required amounts of water in boilers, to adjust supplies of combustion air, and to control the flow of fuel into burners.",Core,08/2023
+51-8021.00,10472,"Monitor boiler water, chemical, and fuel levels, and make adjustments to maintain required levels.",Core,08/2023
+51-8021.00,10475,Analyze problems and take appropriate action to ensure continuous and reliable operation of equipment and systems.,Core,08/2023
+51-8021.00,10469,"Observe and interpret readings on gauges, meters, and charts registering various aspects of boiler operation to ensure that boilers are operating properly.",Core,08/2023
+51-8021.00,10476,"Maintain daily logs of operation, maintenance, and safety activities, including test results, instrument readings, and details of equipment malfunctions and maintenance work.",Core,08/2023
+51-8021.00,10470,"Test boiler water quality or arrange for testing and take necessary corrective action, such as adding chemicals to prevent corrosion and harmful deposits.",Core,08/2023
+51-8021.00,10474,"Monitor and inspect equipment, computer terminals, switches, valves, gauges, alarms, safety devices, and meters to detect leaks or malfunctions and to ensure that equipment is operating efficiently and safely.",Core,08/2023
+51-8021.00,10478,Switch from automatic to manual controls and isolate equipment mechanically and electrically to allow for safe inspection and repair work.,Core,08/2023
+51-8021.00,10481,"Perform or arrange for repairs, such as complete overhauls, replacement of defective valves, gaskets, or bearings, or fabrication of new parts.",Core,08/2023
+51-8021.00,10477,"Adjust controls and/or valves on equipment to provide power, and to regulate and set operations of system or industrial processes.",Core,08/2023
+51-8021.00,10479,"Clean and lubricate boilers and auxiliary equipment and make minor adjustments as needed, using hand tools.",Core,08/2023
+51-8021.00,10483,"Develop operation, safety, and maintenance procedures or assist in their development.",Core,08/2023
+51-8021.00,10486,"Test electrical systems to determine voltages, using voltage meters.",Core,08/2023
+51-8021.00,10485,Contact equipment manufacturers or appropriate specialists when necessary to resolve equipment problems.,Core,08/2023
+51-8021.00,10482,"Weigh, measure, and record fuel used.",Core,08/2023
+51-8021.00,10489,Receive instructions from steam engineers regarding steam plant and air compressor operations.,Core,08/2023
+51-8021.00,10484,"Install burners and auxiliary equipment, using hand tools.",Core,08/2023
+51-8021.00,10480,Check the air quality of ventilation systems and make adjustments to ensure compliance with mandated safety codes.,Core,08/2023
+51-8021.00,10487,"Provide assistance to plumbers in repairing or replacing water, sewer, or waste lines, and in daily maintenance activities.",Core,08/2023
+51-8021.00,10473,"Fire coal furnaces by hand or with stokers and gas- or oil-fed boilers, using automatic gas feeds or oil pumps.",Supplemental,08/2023
+51-8021.00,10488,"Supervise the work of assistant stationary engineers, turbine operators, boiler tenders, or air conditioning and refrigeration operators and mechanics.",Supplemental,08/2023
+51-8021.00,10491,Investigate and report on accidents.,Supplemental,08/2023
+51-8021.00,10492,Operate mechanical hoppers and provide assistance in their adjustment and repair.,Supplemental,08/2023
+51-8021.00,10490,"Ignite fuel in burners, using torches or flames.",Supplemental,08/2023
