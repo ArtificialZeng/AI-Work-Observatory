@@ -8,7 +8,13 @@
 
 ![AI 与工作](overview.zh-CN.svg)
 
-## 研究结果
+## 同一任务在多少地方排第一？
+
+| 专题 | 主要发现 | 证据 |
+| --- | --- | --- |
+| [各地检索任务](studies/SearchWave/README.zh-CN.md) | 2026 年 6 月，信息检索在 Claude.ai 公布的 120 个地区中有 **119 个**排第一，含并列。全球表中该任务占 **5.82%**。 | [数据](studies/SearchWave/monthly.csv) · [离线报告](https://github.com/ArtificialZeng/AI-Work-Observatory/raw/refs/heads/main/studies/SearchWave/SearchWave.html) |
+
+## 职业与任务覆盖
 
 | 专题 | 主要发现 | 证据 |
 | --- | --- | --- |

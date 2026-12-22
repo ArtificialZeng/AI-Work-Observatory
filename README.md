@@ -8,7 +8,13 @@ Four studies trace a published percentage back to its release, task, channel and
 
 ![AI and work](overview.svg)
 
-## Explore the results
+## How widely did the same task lead?
+
+| Study | Finding | Evidence |
+| --- | --- | --- |
+| [Search across countries](studies/SearchWave/README.md) | In June 2026, information search ranked first in **119 of 120** reporting areas on Claude.ai, including ties. Its share in the global table was **5.82%**. | [Data](studies/SearchWave/monthly.csv) · [Offline report](https://github.com/ArtificialZeng/AI-Work-Observatory/raw/refs/heads/main/studies/SearchWave/SearchWave.html) |
+
+## Occupations and task coverage
 
 | Study | Finding | Evidence |
 | --- | --- | --- |
