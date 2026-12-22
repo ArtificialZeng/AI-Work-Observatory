@@ -1,0 +1,8 @@
+month,visible_3way_n,strict_ai>api>code,robust_ai>api>code,strict_api>ai>code,robust_api>ai>code,strict_code>ai>api,robust_code>ai>api,strict_ai>code>api,robust_ai>code>api,strict_api>code>ai,robust_api>code>ai,strict_code>api>ai,robust_code>api>ai,strict_total,strict_ties,robust_total
+2026-04,1280,141,60,92,45,88,43,83,29,77,39,77,42,558,722,258
+2026-05,1477,155,64,110,49,77,43,75,23,72,26,74,43,563,914,248
+2026-06,1713,166,70,112,47,78,44,81,31,74,33,83,43,594,1119,268
+2026-07,1690,156,70,115,50,85,43,92,29,78,34,82,45,608,1082,271
+2026-08,1766,152,67,107,41,86,42,81,33,75,31,90,50,591,1175,264
+2026-09,1742,156,70,102,41,105,50,103,33,79,36,96,48,641,1101,278
+2026-10,2008,120,54,81,33,133,59,154,54,95,41,81,35,664,1344,276

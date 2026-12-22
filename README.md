@@ -2,9 +2,17 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## What changes across products?
+
+**6 studies in this collection** · Compare disclosed task shares across three products. The same product can also change over time.
+
+| Study | Finding | Evidence |
+| --- | --- | --- |
+| [Product differences exceeded month-to-month changes](studies/ProductMix/README.md) | Across seven months, the largest within-product distance was **0.222**. The smallest distance between products was **0.487** on published global task shares. | [CSV](studies/ProductMix/evidence/nearestapp_summary.csv) · [Evidence ZIP](https://github.com/ArtificialZeng/AI-Work-Observatory/raw/refs/heads/main/studies/ProductMix/ProductMix-evidence.zip) |
+
 ## What does an occupation label measure?
 
-Four studies trace a published percentage back to its release, task, channel and time window. These are aggregate usage and exposure measures. Jobs and users are unobserved.
+The studies trace a published percentage back to its release, task, channel and time window. These are aggregate usage and exposure measures. Jobs and users are unobserved.
 
 ![AI and work](overview.svg)
 
@@ -52,4 +60,4 @@ Download the [complete repository](https://github.com/ArtificialZeng/AI-Work-Obs
 (cd studies/Coverage && python3 persist.py && python3 same_tasks.py && python3 tied_tasks.py)
 ~~~
 
-Independent analysis of public data, collected by 21 December 2026 UTC. Source credits and data terms appear in the individual studies. The original providers have not endorsed these interpretations.
+Independent analysis of public data, with source dates in the study notes. Source credits and data terms appear in the individual studies. The original providers have not endorsed these interpretations.
