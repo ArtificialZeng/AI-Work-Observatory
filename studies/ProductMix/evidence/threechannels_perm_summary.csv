@@ -1,0 +1,17 @@
+scope,permutation,apr_strict_n,apr_strict_unknown_any_later,strict_hold_all6,strict_hold_all6_pct_of_apr,tol_compat_hold_all6,apr_robust_n,apr_robust_unknown_any_later,robust_hold_all7,robust_hold_all7_pct_of_apr_rob,apr_rob_hold_strict_all6,apr_strict_hold_rob_all6
+apr_visible_1280,ai>api>code,141,3,62,43.97,122,60,0,29,48.33,38,31
+apr_visible_1280,api>ai>code,92,2,33,35.87,77,45,0,18,40.00,24,18
+apr_visible_1280,code>ai>api,88,1,42,47.73,78,43,1,17,39.53,30,19
+apr_visible_1280,ai>code>api,83,5,34,40.96,70,29,2,12,41.38,18,12
+apr_visible_1280,api>code>ai,77,2,39,50.65,63,39,1,11,28.21,26,11
+apr_visible_1280,code>api>ai,77,2,36,46.75,59,42,0,18,42.86,23,18
+apr_visible_1280,TOTAL_ORDERED,558,15,246,44.09,469,258,4,105,40.70,159,109
+apr_visible_1280,APR_TIES(all_zero=158),722,92,0,0.00,0,1022,103,0,0.00,0,0
+all7m_common_1173,ai>api>code,138,0,62,44.93,122,60,0,29,48.33,38,31
+all7m_common_1173,api>ai>code,90,0,33,36.67,77,45,0,18,40.00,24,18
+all7m_common_1173,code>ai>api,87,0,42,48.28,78,42,0,17,40.48,30,19
+all7m_common_1173,ai>code>api,78,0,34,43.59,70,27,0,12,44.44,18,12
+all7m_common_1173,api>code>ai,75,0,39,52.00,63,38,0,11,28.95,26,11
+all7m_common_1173,code>api>ai,75,0,36,48.00,59,42,0,18,42.86,23,18
+all7m_common_1173,TOTAL_ORDERED,543,0,246,45.30,469,254,0,105,41.34,159,109
+all7m_common_1173,APR_TIES(all_zero=119),630,0,0,0.00,0,919,0,0,0.00,0,0

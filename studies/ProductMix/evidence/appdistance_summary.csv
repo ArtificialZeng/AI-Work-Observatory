@@ -1,0 +1,10 @@
+pair,category,n_months,mean_union,mean_intersection,tvd_mean,tvd_min,tvd_max,k50_min,k50_max,k50_mean
+1p_api_vs_claude_ai,onet,7,3563.4,2138.4,0.5051,0.48919,0.529827,65,74,69.14
+1p_api_vs_claude_ai,soc_occupation,7,755.4,682.9,0.352829,0.34008,0.381211,32,34,33.14
+1p_api_vs_claude_ai,major,7,22.0,21.7,0.160313,0.137188,0.175855,3,4,3.71
+1p_api_vs_claude_code,onet,7,2932.6,1772.0,0.552839,0.520998,0.582317,39,51,42.71
+1p_api_vs_claude_code,soc_occupation,7,725.6,603.4,0.471452,0.439674,0.498149,17,20,18.71
+1p_api_vs_claude_code,major,7,22.0,21.7,0.344412,0.321571,0.364891,2,2,2.0
+claude_ai_vs_claude_code,onet,7,3237.0,1847.4,0.570299,0.512896,0.596885,43,55,46.71
+claude_ai_vs_claude_code,soc_occupation,7,731.1,603.0,0.501217,0.444914,0.524613,19,23,20.71
+claude_ai_vs_claude_code,major,7,22.0,22.0,0.410371,0.348867,0.433589,2,2,2.0

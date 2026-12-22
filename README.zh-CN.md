@@ -2,9 +2,17 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 不同产品的使用有何区别？
+
+**本仓库共 6 个专题** · 比较三种产品的公开任务构成，同时观察各产品随时间的变化。
+
+| 研究 | 主要发现 | 证据 |
+| --- | --- | --- |
+| [产品之间的差异有多大？](studies/ProductMix/README.zh-CN.md) | 连续七个月的全球任务份额中，同一产品跨月的最大距离为 **0.222**，不同产品之间的最小距离为 **0.487**。 | [CSV](studies/ProductMix/evidence/nearestapp_summary.csv) · [证据包 ZIP](https://github.com/ArtificialZeng/AI-Work-Observatory/raw/refs/heads/main/studies/ProductMix/ProductMix-evidence.zip) |
+
 ## 职业标签到底测到了什么？
 
-四项研究分别追查数据版本、任务归类、产品渠道和时间窗口。公开表反映使用与暴露度，未观测到用户身份和就业变化。
+这些研究追查数据版本、任务归类、产品渠道和时间窗口。公开表反映使用与暴露度，未观测到用户身份和就业变化。
 
 ![AI 与工作](overview.zh-CN.svg)
 
@@ -52,4 +60,4 @@
 (cd studies/Coverage && python3 persist.py && python3 same_tasks.py && python3 tied_tasks.py)
 ~~~
 
-独立分析使用截至 2026 年 12 月 21 日 UTC 采集的公开数据。署名与数据许可见各专题。结论由本项目负责。
+独立分析使用公开数据，采集日期见各专题。署名与数据许可见各专题。结论由本项目负责。
