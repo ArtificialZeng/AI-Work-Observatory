@@ -2,9 +2,22 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 公开数据研究记录
+
+**4 个专题 · 10 条记录** · [总索引](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md#field-ai-work-observatory)
+
+| 专题 | 一项报告结果 | 记录 |
+|---|---|---|
+| [AI、招聘与裁员](studies/EmploymentSignals/README.zh-CN.md) | 把 AI 和其他技术类理由合并后，公告中的相关裁员人数占比仍从 6.40% 升至 20.76%。 | [155](studies/EmploymentSignals/README.zh-CN.md#r155) · [157](studies/EmploymentSignals/README.zh-CN.md#r157) · [158](studies/EmploymentSignals/README.zh-CN.md#r158) |
+| [编程、办公与客服试验](studies/WorkplaceTrials/README.zh-CN.md) | 三家企业的 AI 编程试验中，微软占样本的 31.25%，占合并估计权重的 63.91%。 | [168](studies/WorkplaceTrials/README.zh-CN.md#r168) · [173](studies/WorkplaceTrials/README.zh-CN.md#r173) · [191](studies/WorkplaceTrials/README.zh-CN.md#r191) |
+| [多款 AI 助手的用户重合](studies/AssistantReach/README.zh-CN.md) | 六国调查中，若每个品牌用户都计入每周 AI 使用者，至少约 17% 的周用户同一周用过前四款中的两款以上。 | [165](studies/AssistantReach/README.zh-CN.md#r165) · [253](studies/AssistantReach/README.zh-CN.md#r253) |
+| [模型下载与产学合作](studies/OpenModels/README.zh-CN.md) | 千问在较小的四档下载榜中按系列合计居首，其中两档的单款冠军来自其他系列。 | [213](studies/OpenModels/README.zh-CN.md#r213) · [230](studies/OpenModels/README.zh-CN.md#r230) |
+
+这些记录由 Gemini（Carbon，High）依据公开资料整理，发布时未独立复算。部分记录使用同一批数据，或转述所引文献的研究结果。
+
 ## 不同产品的使用有何区别？
 
-**本仓库共 6 个专题** · 比较三种产品的公开任务构成，同时观察各产品随时间的变化。
+**本节共 6 个专题** · 比较三种产品的公开任务构成，同时观察各产品随时间的变化。
 
 | 研究 | 主要发现 | 证据 |
 | --- | --- | --- |
