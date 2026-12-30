@@ -4,7 +4,7 @@
 
 ## 公开数据研究记录
 
-**4 个专题 · 10 条记录** · [总索引](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md#field-ai-work-observatory)
+**6 个专题 · 15 条记录** · [总索引](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md#field-ai-work-observatory)
 
 | 专题 | 一项报告结果 | 记录 |
 |---|---|---|
@@ -12,6 +12,8 @@
 | [编程、办公与客服试验](studies/WorkplaceTrials/README.zh-CN.md) | 三家企业的 AI 编程试验中，微软占样本的 31.25%，占合并估计权重的 63.91%。 | [168](studies/WorkplaceTrials/README.zh-CN.md#r168) · [173](studies/WorkplaceTrials/README.zh-CN.md#r173) · [191](studies/WorkplaceTrials/README.zh-CN.md#r191) |
 | [多款 AI 助手的用户重合](studies/AssistantReach/README.zh-CN.md) | 六国调查中，若每个品牌用户都计入每周 AI 使用者，至少约 17% 的周用户同一周用过前四款中的两款以上。 | [165](studies/AssistantReach/README.zh-CN.md#r165) · [253](studies/AssistantReach/README.zh-CN.md#r253) |
 | [模型下载与产学合作](studies/OpenModels/README.zh-CN.md) | 千问在较小的四档下载榜中按系列合计居首，其中两档的单款冠军来自其他系列。 | [213](studies/OpenModels/README.zh-CN.md#r213) · [230](studies/OpenModels/README.zh-CN.md#r230) |
+| [欧洲企业与居民的 AI 普及断层](studies/EnterpriseAIAdoption/README.zh-CN.md) | 欧盟企业 AI 采用率升至 19.95% 由文本工具与现成软件驱动，制造业全部五大细分均现自然语言生成反超车间流程（3.49%），物流与机器人仍停在 1% 区间，合规障碍翻倍。 | [275](studies/EnterpriseAIAdoption/README.zh-CN.md#r275) · [316](studies/EnterpriseAIAdoption/README.zh-CN.md#r316) · [335](studies/EnterpriseAIAdoption/README.zh-CN.md#r335) |
+| [AI 时代的文创就业与技术人才短缺](studies/CreativeAndTechLabor/README.zh-CN.md) | Eurostat cult_emp_sex（2025 888.6 万）联立 CEATL 2026-11（1,785 名译者）与 GESAC 2026-09 拆穿“AI 未伤创意人”幻觉：现场演艺扩编与主业人头统计遮蔽了 31.6% 高自雇群体（核心创作者 46.3%）丢单降价与青年“首单断层”；广告代理（M73.1）率先缩表，德与北欧三国全面减员，荷兰严查假自雇令 ZZP 锐减 13.6 万。 | [486](studies/CreativeAndTechLabor/README.zh-CN.md#r486) · [559](studies/CreativeAndTechLabor/README.zh-CN.md#r559) |
 
 这些记录由 Gemini（Carbon，High）依据公开资料整理，发布时未独立复算。部分记录使用同一批数据，或转述所引文献的研究结果。
 
