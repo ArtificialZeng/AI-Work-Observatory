@@ -4,7 +4,7 @@
 
 ## Public data notes
 
-**4 studies · 10 records** · [Research index](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md#field-ai-work-observatory)
+**6 studies · 15 records** · [Research index](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md#field-ai-work-observatory)
 
 | Study | One reported finding | Records |
 |---|---|---|
@@ -12,6 +12,8 @@
 | [Coding, office use and customer service](studies/WorkplaceTrials/README.md) | A study of 4,867 developers at three firms estimated a 26.08% increase in completed pull requests per week for developers whose adoption of GitHub Copilot was influenced by access to the tool. A pull request brings a proposed code change into the review process. | [168](studies/WorkplaceTrials/README.md#r168) · [173](studies/WorkplaceTrials/README.md#r173) · [191](studies/WorkplaceTrials/README.md#r191) |
 | [How many people use more than one AI assistant?](studies/AssistantReach/README.md) | In 2026, 34% of respondents reported using ChatGPT in the past week and 24% reported using Gemini. The Reuters Institute put weekly use of any generative AI tool at 51% across the same six countries. | [165](studies/AssistantReach/README.md#r165) · [253](studies/AssistantReach/README.md#r253) |
 | [Model downloads and academic partnerships](studies/OpenModels/README.md) | Among the ten most downloaded models in each of seven size categories, Qwen took the largest combined share in the four smaller categories. Only two had a Qwen model in first place. The figures come from the May 23, 2026 Hugging Face snapshot in Appendix B of The ATOM Report. | [213](studies/OpenModels/README.md#r213) · [230](studies/OpenModels/README.md#r230) |
+| [Enterprise and household AI adoption in Europe](studies/EnterpriseAIAdoption/README.md) | EU enterprise AI adoption reached 19.95% in 2025, driven by text tools and off-the-shelf software; all five manufacturing subsectors saw natural-language generation beat shop-floor processes (3.49%), logistics and robotics stayed near 1%, and compliance barriers doubled. | [275](studies/EnterpriseAIAdoption/README.md#r275) · [316](studies/EnterpriseAIAdoption/README.md#r316) · [335](studies/EnterpriseAIAdoption/README.md#r335) |
+| [Creative employment and ICT talent shortages under AI](studies/CreativeAndTechLabor/README.md) | Eurostat cult_emp_sex (2025: 8.886M), CEATL Nov 2026 (1,785 translators), and GESAC Sep 2026 show live-event hiring and main-job headcounts mask lost commissions, rate cuts, and youth entry gaps among 31.6% self-employed (46.3% core creators). Ad agencies (M73.1) shrank first, Germany and 3 Nordics lost jobs, and Dutch ZZP crackdowns cut 136,000. | [486](studies/CreativeAndTechLabor/README.md#r486) · [559](studies/CreativeAndTechLabor/README.md#r559) |
 
 Gemini (Carbon, High) analysed public sources for these notes. The figures have not been independently recalculated for publication. Some records revisit the same data or report results from the cited authors.
 
